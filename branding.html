@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART GAM - Branding</title>
+    <link rel="icon" type="image/png" href="img_vid/favicon_gam.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bleu1': '#0000b9',
+                        'bleu2': '#00005c',
+                        'gris1': '#f6f6f6',
+                    },
+                    fontFamily: {
+                        'tungsten': ['Tungsten', 'sans-serif'],
+                        'gontserrat': ['Gontserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white">
+
+    <!-- Floating Elements -->
+    <div class="lang-selector hidden md:flex">
+        <a href="#" class="active">FR</a>
+        <a href="#">EN</a>
+        <a href="#">PT</a>
+    </div>
+
+    <a href="https://wa.me/message/VNTTZXK2H2ECF1" target="_blank" rel="noopener" class="whatsapp-btn"
+        aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span><span></span><span></span>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <a href="index.html">Accueil</a>
+        <a href="artgam.html">Art Gam</a>
+        <a href="branding.html">Branding</a>
+        <a href="flyer.html">Flyer</a>
+        <a href="banner.html">Banner</a>
+        <a href="motion.html">Motion Design</a>
+        <a href="webdesign.html">Web Design</a>
+        <a href="autres.html">Autres Designs</a>
+        <a href="packages.html">Packages</a>
+        <a href="logo120.html">120+ Logo</a>
+    </div>
+
+    <!-- INTERNAL HEADER -->
+    <header class="internal-header">
+        <div class="max-w-[1000px] mx-auto px-6 h-full flex items-center justify-between">
+            <!-- Logo -->
+            <a href="index.html" class="flex-shrink-0">
+                <img src="img_vid/logogam_noir.png" alt="ART GAM" class="h-6">
+            </a>
+
+            <!-- Nav Pill (Desktop) -->
+            <div class="nav-pill hidden lg:flex items-center gap-6 px-8 py-3">
+                <a href="index.html">Accueil</a>
+                <a href="artgam.html">Art Gam</a>
+                <div class="dropdown relative">
+                    <a href="#" class="dropdown-trigger flex items-center gap-1">
+                        Services
+                        <svg class="w-3 h-3 ml-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="branding.html" class="active-link">Branding</a>
+                        <a href="flyer.html">Flyer</a>
+                        <a href="banner.html">Banner</a>
+                        <a href="motion.html">Motion Design</a>
+                        <a href="webdesign.html">Web Design</a>
+                        <a href="autres.html">Autres Designs</a>
+                    </div>
+                </div>
+                <a href="packages.html">Packages</a>
+                <a href="logo120.html">120+ Logo</a>
+            </div>
+
+            <!-- Page Title -->
+            <h1 class="text-3xl font-tungsten grain-text text-bleu1 uppercase tracking-wide mr-0 md:mr-12 lg:mr-0">
+                BRANDING</h1>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-10 px-6 max-w-[1400px] mx-auto">
+
+        <hr class="border-t-2 border-gray-100 my10">
+        <!-- reddesigner -->
+        <section id="reddesigner" class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #ff0000;">RED
+                    DESIGNER
+                </h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    RED DESIGNER est une plateforme e-commerce lancée en avril 2026, spécialisée dans le textile et
+                    les accessoires en Print On Demand. Notre mission a été de concevoir une identité visuelle dynamique
+                    capable de fusionner l'audace graphique avec une infrastructure de vente totalement automatisée. Ce
+                    système, porté par l'énergie du rouge, assure une cohérence de marque percutante, du catalogue
+                    numérique jusqu'au packaging final. Une alliance stratégique entre créativité brute et performance
+                    commerciale moderne.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red0.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red1.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red2.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red3.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red4.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #ff0000; color: #111111;">
+                            #ff0000
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #111111; color: #ffffff;">
+                            #111111
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #e2d5d5; color: #111111;">
+                            #e2d5d5
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #b56b00; color: #ffffff;">
+                            #b56b00
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #ff0000;">Lato (Bold)
+                            </h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #ff0000;">Mayonice
+                                (Regular)</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redmo.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redmo1.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redmo2.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redmo3.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redmo4.webp" alt="reddesigner"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- communication visuelle -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/red5.webp" alt="Flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redfl.webp" alt="Flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redfl1.webp" alt="Flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/redfl2.webp" alt="Flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/redvid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #111111cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/redvid1.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #111111cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">COLLECTION
+                            </span>
+                        </div>
+                    </div>
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/redvid2.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #111111cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">T-SHIRT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- olamel -->
+        <section id="olamel" class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #00a900;">OLAMEL POLYCLINIQUE
+                </h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    OLAMEL est une institution médicale de référence conçue pour répondre aux défis structurels du
+                    système
+                    de santé haïtien à travers une approche de proximité. Notre mission a consisté à bâtir une identité
+                    visuelle forte et crédible, capable de restaurer la relation de confiance entre la polyclinique et
+                    ses
+                    patients dans un environnement saturé de désinformation. Ce projet constitue une alliance
+                    stratégique
+                    entre expertise clinique et innovation digitale pour une santé plus proche de tous.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamel1.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamel2.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamel3.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamel4.jpg" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamel5.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #2F80ED; color: #ffffff;">
+                            #2F80ED
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #40e0d0; color: #157f1f;">
+                            #40e0d0
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #00ed00; color: #157f1f;">
+                            #00ed00
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #00a900; color: #ffffff;">
+                            #00a900
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #157f1f; color: #ffffff;">
+                            #157f1f
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #40e0d0;">Base
+                                Neue
+                                (W.Bold)
+                            </h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #157f1f;">Corbel
+                                (Bold)</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application --> <!-- modele 120+logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelmo.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelmo1.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelmo2.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelmo3.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelmo4.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelmo5.webp" alt="olamel"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <!-- <div
+                        class="gallery-item aspect-square bg-gray-50 flex items-center justify-center relative slideshow">
+                        <img src="img_vid/brand/olamelcv.webp" alt="Modele 2 images"
+                            class="object-contain h-full w-full transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/olamelcvi.webp" alt="Modele 2 images"
+                            class="object-contain h-full w-full transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div> -->
+                </div>
+            </div>
+
+            <!-- communication visuelle -->
+            <!-- <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamel6.webp" alt="Flyer" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div
+                        class="gallery-item aspect-square bg-gray-50 flex items-center justify-center relative slideshow">
+                        <img src="img_vid/brand/olamelcv.webp" alt="Modele 2 images"
+                            class="h-full w-auto transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/olamelcvi.webp" alt="Modele 2 images"
+                            class="h-full w-auto transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelentete.webp" alt="Flyer" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelfl.webp" alt="Flyer" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelfl1.webp" alt="Flyer" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelfl2.webp" alt="Flyer" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/olamelcover.webp" alt="Flyer" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div> -->
+
+            <!-- modele galerie -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4">
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/olamel6.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/olamelcv.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/olamelcvi.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/olamelentete.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/olamelfl.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/olamelfl1.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/olamelfl2.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/olamelcover.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- marica -->
+        <section id="marica" class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #5D8139;">MARICA</h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    MARICA est une entreprise d'excellence dédiée à l'art culinaire et à la valorisation des saveurs
+                    authentiques haïtiennes. Notre mission a consisté à professionnaliser l'image de produits
+                    traditionnels
+                    (tels que le manba, le crémas ou le pain patate) pour les propulser vers un marché haut de gamme. En
+                    fusionnant l'esthétique artisanale avec un design institutionnel moderne, nous avons créé une
+                    identité
+                    visuelle qui célèbre le terroir tout en garantissant une crédibilité commerciale absolue. Une
+                    signature
+                    visuelle savoureuse qui transforme chaque produit en une expérience de luxe.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/marica.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/marica0.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/marica1.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/marica2.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/marica3.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/marica4.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #334c24; color: #ffffff;">
+                            #334c24
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #5D8139; color: #ffffff;">
+                            #5D8139
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #7cb542; color: #ffffff;">
+                            #7cb542
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #f3de2a; color: #334c24;">
+                            #f3de2a
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #fcb02a; color: #334c24;">
+                            #fcb02a
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #bf6628; color: #ffffff;">
+                            #bf6628
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #a71e22; color: #ffffff;">
+                            #a71e22
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #5D8139;">Kanit
+                                (Regular)
+                            </h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #bf6628;">Baloo
+                                (Regular)</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo1.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo2.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo3.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo4.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo5.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo6.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo7.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/maricamo8.webp" alt="marica"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- communication visuelle -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4">
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/marica5.webp" alt="Pattern" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricastickliq.webp" alt="sticker" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricastickcre1.webp" alt="sticker" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricastickcre.webp" alt="sticker" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricastickpain.webp" alt="sticker" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricafl.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricastickman.webp" alt="sticker" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/maricastickcha.webp" alt="sticker" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/maricavid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #5d8139cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- alagounanie -->
+        <section id="alagounanie" class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #af3800;">ALAGOU NANIE
+                </h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    ALAGOU NANIE transcende l'art culinaire pour devenir une véritable passion de famille. Entre
+                    recettes
+                    authentiques et décoration événementielle, nous avons conçu une identité visuelle qui sublime chaque
+                    saveur, des condiments faits maison aux pâtisseries fines. Une signature mémorable où la fraîcheur
+                    des
+                    ingrédients rencontre l'élégance du design. Le goût qui reste en mémoire, désormais porté par une
+                    image
+                    de marque d'excellence.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagou.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagou1.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagou2.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagou3.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagou4.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagou5.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #af3800; color: #ffffff;">
+                            #af3800
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #ff9f19; color: #af3800;">
+                            #ff9f19
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #ffffff; color: #af3800;">
+                            #ffffff
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #af3800;">Astonpoliz
+                                (Regular)
+                            </h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #ff9f19;">Arial
+                                (Regular)</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoumo.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoumo1.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoumo2.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoumo3.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoumo4.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoumo5.webp" alt="alagou"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- communication visuelle -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoufl.webp" alt="flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoufl1.webp" alt="flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/alagoufl2.webp" alt="flyer"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/alagouvid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #af3800;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- strive -->
+        <section id="strive" class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #090c9b;">STRIVE</h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    STRIVE est une agence de pointe spécialisée dans le développement web et le marketing digital,
+                    conçue
+                    pour transformer l'ambition en résultats concrets
+                    Fidèle à son nom, la plateforme incarne la persévérance et l'effort stratégique nécessaires pour
+                    atteindre l'excellence dans un écosystème numérique compétitif. Nous avons bâti une identité
+                    visuelle
+                    forte et institutionnelle qui reflète la puissance de l'innovation et l'engagement envers la
+                    croissance
+                    durable de nos partenaires.
+
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strive.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strive0.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strive1.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strive2.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strive3.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strive4.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #090c9b; color: #ffffff;">
+                            #090c9b
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #0080ff; color: #090c9b;">
+                            #0080ff
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #adf3ff; color: #090c9b;">
+                            #adf3ff
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #090c9b;">Bizmo
+                                (Regular - Bold)
+                            </h2>
+                        </div>
+                        <!-- <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #0080ff;">Arial
+                                (Regular)</h2>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- application -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strivemo.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strivemo1.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strivemo2.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strivemo3.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/strivemo4.webp" alt="strive"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/strivevid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #090c9b;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- big -->
+        <section class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #16b7ef;">BEST IMPACT GROUP</h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    BIG (Best Impact Group) est votre allié technologique de confiance, spécialisé dans les appareils et
+                    accessoires qui rendent votre quotidien plus fluide et connecté. Nous avons conçu une identité
+                    chaleureuse et dynamique qui place l'utilisateur au cœur de l'innovation, transformant chaque achat
+                    en
+                    une expérience simple, humaine et accessible. Bien plus qu’une boutique, nous sommes une équipe
+                    passionnée, déterminée à mettre le meilleur de la technologie à votre portée avec proximité et
+                    savoir-faire. Parce qu’ensemble, nous créons le meilleur impact pour votre avenir numérique.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/big.webp" alt="big" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/big0.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/big1.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/big2.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/big3.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/big4.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #16b7ef; color: #083356;">
+                            #16b7ef
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #083356; color: #ffffff;">
+                            #083356
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #ed430f; color: #ffffff;">
+                            #ed430f
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #083356;">TT
+                                Interphases
+                                (Bold)
+                            </h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #16b7ef;">Jacques Pro
+                                (Medium)</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/bigmo.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/bigmo1.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/bigmo2.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/bigmo3.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/bigmo4.webp" alt="big"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- communication visuelle -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4">
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/big5.webp" alt="pattern" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/bigcv.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/bigcvi.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/bigfl.webp" alt="flyer" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/bigvid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #16b7ef;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- gebro -->
+        <section id="gebro" class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #390040;">GEBRO</h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    GEBRO est une agence de communication visuelle 360° dédiée à la centralisation stratégique de
+                    l'image de
+                    marque. Nous éliminons la fragmentation créative en devenant l'unique point de contact pour chaque
+                    besoin institutionnel. Cette synergie garantit une harmonie visuelle absolue et une efficacité
+                    opérationnelle sans compromis. Une structure d’excellence conçue pour propulser l'identité des
+                    grandes
+                    entreprises.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebro.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebro2.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebro2a.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebro2b.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebro3.jpg" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebro4.jpg" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #390040; color: #ffffff;">
+                            #390040
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #730071; color: #ffffff;">
+                            #730071
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #000000; color: #ffffff;">
+                            #000000
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #ffffff; color: #390040;">
+                            #ffffff
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #390040;">Cocogoose
+                                (S.Light)</h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #730071;">Corp (Bold)
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION DU LOGO</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebrobadgee.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebrobrochure3.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebrocvis.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebromo.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebromo1.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/gebromo2.webp" alt="gebro"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- communication visuelle -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">COMMUNICATION VISUELLE</h3>
+                <div class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4">
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/gebro2c.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/gebrobadge.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/gebrobad.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/gebrobroch.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/gebrobrochure1.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/gebrobrochure2.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/gebrocov.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/gebrocv.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/gebrocvi.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/gebrofl.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/gebrofl1.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/gebrofl2.webp" alt="Flyer" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/gebrovid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #730071cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/gebrovid1.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #730071cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ASSURANCE
+                                SANTE</span>
+                        </div>
+                    </div>
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/gebrovid2.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #730071cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">SERVICES
+                                DE COMM.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- laflore -->
+        <section class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #139600;">LA FLORE PEPINIERE</h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    LA FLORE PEPINIERE est une marque spécialisée dans la vente de végétaux et l'aménagement
+                    paysager sur mesure. Notre intervention a consisté à professionnaliser l'image de la marque en
+                    fusionnant la fraîcheur organique de la nature avec un design institutionnel épuré. Cette nouvelle
+                    identité transforme chaque espace vert en une véritable signature de prestige, inspirant confiance
+                    et
+                    sérénité. Une alliance parfaite entre esthétique naturelle et rigueur corporative.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/lfp.webp" alt="laflore"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/lfp0.webp" alt="laflore"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/lfp1.webp" alt="laflore"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/lfp2.webp" alt="laflore"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/lfp3.webp" alt="laflore"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/lfp4.webp" alt="laflore"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #139600; color: #ffffff;">
+                            #139600
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #49bc31; color: #ffffff;">
+                            #49bc31
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #b57d00; color: #ffffff;">
+                            #b57d00
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #845e00; color: #ffffff;">
+                            #845e00
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #139600;">Arial
+                                Rounded
+                                (MT Bold)</h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #845e00;">Maiandra GD
+                                (Regular)
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application & communication visuelle -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">APPLICATION & COMMUNICATION VISUELLE</h3>
+                <div class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4">
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/lfp5.webp" alt="laflore" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/lfpbadge.webp" alt="laflore" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/lfpcv.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/lfpcvi.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/lfpbadg.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/lfpcvis.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50 slideshow">
+                        <img src="img_vid/brand/lfpflyer.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-100 relative slide-img">
+                        <img src="img_vid/brand/lfpflyer1.webp" alt="Modele 2 images"
+                            class="w-full h-full object-cover transition-opacity duration-1000 opacity-0 absolute top-0 left-0 slide-img">
+                    </div>
+                </div>
+            </div>
+
+            <!-- motion design -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">MOTION DESIGN</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/lfpvid.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #139600cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">ANIMATION
+                                DU LOGO</span>
+                        </div>
+                    </div>
+                    <div class="video-card bg-black rounded-xl overflow-hidden relative group cursor-pointer">
+                        <video src="img_vid/brand/lfpvid1.mp4" preload="metadata"
+                            class="h-full w-auto object-cover"></video>
+                        <div class="play-overlay absolute inset-0 flex items-center justify-center group-hover:bg-black/20 transition-all pointer-events-none"
+                            style="background-color: #139600cc;">
+                            <span
+                                class="text-white font-['Gontserrat'] font-semibold text-[10px] md:text-base tracking-widest opacity-80 group-hover:scale-110 transition-transform">MOTION
+                                DESIGN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- exploitferme -->
+        <section class="case-study reveal">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-tungsten grain-text mb-2" style="color: #005400;">EXPLOIT FERME CENTER</h2>
+                <p class="text-gray-600 font-gontserrat leading-relaxed text-lg mb-16 text-justify">
+                    EXPLOIT FERME CENTER est une entreprise de premier plan dédiée à la modernisation et à l'excellence
+                    du
+                    secteur agro-industriel. Notre mission a consisté à concevoir une identité visuelle robuste et
+                    institutionnelle, capable de briser les codes traditionnels de l'agriculture pour imposer une image
+                    de
+                    marque forte et fiable. En fusionnant des éléments organiques avec une structure de design épurée,
+                    nous
+                    avons transformé la perception de l'exploitation pour en faire un leader incontournable de la
+                    production
+                    locale. Une signature visuelle d'impact qui allie parfaitement la puissance de la nature à la
+                    rigueur de
+                    l'innovation corporative.
+                </p>
+            </div>
+
+            <!-- logo -->
+            <div class="mb-16">
+                <h3 class="module-label mb-6">LOGO PRINCIPAL - VARIATIONS - MONOCHROME</h3>
+                <div class="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/efc.webp" alt="efc" class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/efc0.webp" alt="efc"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/efc1.webp" alt="efc"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/efc2.webp" alt="efc"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/efc3.webp" alt="efc"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                    <div class="gallery-item aspect-square bg-gray-50 flex items-center justify-center">
+                        <img src="img_vid/brand/efc4.webp" alt="efc"
+                            class="cursor-pointer object-contain h-full w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- palette de couleur & typographie -->
+            <div class="mb-16 flex flex-col md:flex-row gap-12 md:gap-16">
+
+                <div class="w-full md:w-3/5">
+                    <h3 class="module-label mb-6">PALETTE DE COULEUR</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #005400; color: #ffffff;">
+                            #005400
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #008f00; color: #ffffff;">
+                            #008f00
+                        </div>
+                        <div class="flex-1 min-w-[100px] h-[50px] rounded-lg flex items-center justify-center border border-gray-200 font-medium tracking-wider text-xs transition-transform"
+                            style="background-color: #00cc00; color: #ffffff;">
+                            #00cc00
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex flex-col justify-end">
+                    <h3 class="module-label mb-6">TYPOGRAPHIE</h3>
+                    <div class="flex flex-row gap-6 md:gap-8">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Principal</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #005400;">Prefectures
+                                (Regular)</h2>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm font-medium tracking-wide text-gray-200 uppercase">Font Secondaire</p>
+                            <h2 class="text-lg md:text-2xl font-bold tracking-tight" style="color: #008f00;">Vastine
+                                (Regular)
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- application & communication visuelle -->
+            <div>
+                <h3 class="module-label mb-6">APPLICATION & COMMUNICATION VISUELLE</h3>
+                <div class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4">
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efc5.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo0.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo1.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo2.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo3.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo4a.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo4.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo5.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcmo6.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-item break-inside-avoid mb-4 overflow-hidden bg-gray-50">
+                        <img src="img_vid/brand/efcfl.webp" alt="efc" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- description, logo, construction du logo, palette de couleur, typographie, application, 
+             communication visuelle (patterns, letterhead, business card, badge, flyer, sticker), motion design -->
+
+        </section>
+
+        <!-- reddesigner, olamel, echo, marica, alagou, strive, big, gebro, laflore, exploitferme, batn -->
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Fermer">&times;</button>
+        <img src="" alt="">
+    </div>
+
+    <!-- SECTION : Footer -->
+    <footer class="site-footer py-12 mt-auto">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6 mb-2 text-sm">
+                <a href="branding.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Branding</a>
+                <span class="text-gray-300">•</span>
+                <a href="flyer.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Flyer</a>
+                <span class="text-gray-300">•</span>
+                <a href="banner.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Banner</a>
+                <span class="text-gray-300">•</span>
+                <a href="motion.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Motion Design</a>
+                <span class="text-gray-300">•</span>
+                <a href="webdesign.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Web Design</a>
+                <span class="text-gray-300">•</span>
+                <a href="autres.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Autres Designs</a>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-16 pt-8">
+                <a href="index.html"><img src="img_vid/logogam_noir.png" alt="ART GAM"
+                        class="h-5 opacity-70 hover:opacity-100 transition-opacity"></a>
+                <div class="footer-social flex items-center gap-5">
+                    <a href="https://www.instagram.com/artgam_?igsh=ZWxkc3JxZDBneWU0" target="_blank" rel="noopener"
+                        aria-label="Instagram">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                    <a href="https://pin.it/AoRg3YtJl" target="_blank" rel="noopener" aria-label="Pinterest">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@artgam_?_r=1&_t=ZS-96ssHRtAuwa" target="_blank" rel="noopener"
+                        aria-label="TikTok">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.fiverr.com/s/0b4W8bq" target="_blank" rel="noopener" aria-label="Fiverr">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 800 800"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M352.56,192c15.68,0,31.36,0,47.03,0c0,25.87,0,51.74,0,77.75c-13.61,0-26.45-0.06-39.28,0.01c-16.87,0.1-32.35,11.08-36.69,27.29c-2.08,7.77-1.87,16.15-2.76,24.84c70.16,0,139.13,0,208.56,0c0,69.44,0,138.4,0,207.7c17.45,0,34.42,0,51.48,0c0,25.94,0,51.54,0,77.28c-60.43,0-120.63,0-181.02,0c0-25.82,0-51.42,0-77.53c17.53,0,34.86,0,52.16,0c0-43.54,0-86.56,0-129.53c-43.61,0-86.9,0-130.09,0c0,43.35,0,86.38,0,129.75c17.29,0,34.26,0,51.36,0c0,25.94,0,51.54,0,77.53c-1.8,0-3.39,0-4.97,0c-31.49,0-62.98-0.01-94.46,0c-27.3,0.01-54.59,0.06-81.89,0.09c0-25.95,0-51.9,0-77.85c17.24,0,34.48,0,51.71,0c0-43.5,0-86.53,0-129.75c-17.43,0-34.57,0-51.71,0c0-25.95,0-51.9,0-77.85c17.23,0,34.46,0,51.57,0c0.47-9.58,0.31-18.8,1.47-27.85c6.04-47.27,40.05-85.83,86.13-97.85C338.17,194.22,345.42,193.33,352.56,192z" />
+                            <path
+                                d="M495.28,192c1.79,0.51,3.58,1.04,5.37,1.54c19.91,5.54,31.8,25.02,27.73,45.44c-3.79,18.99-22.79,32.9-41.8,30.59c-20.96-2.55-35.94-19.97-34.95-40.65c0.84-17.44,13.68-32.4,30.89-36.01c1.03-0.22,2.02-0.61,3.03-0.92C488.8,192,492.04,192,495.28,192z" />
+                        </svg>
+                    </a>
+                </div>
+                <a href="mailto:mwgamael@gmail.com"
+                    class="text-gray-500 hover:text-bleu1 font-gontserrat text-sm transition-colors">mwgamael@gmail.com</a>
+            </div>
+            <div class="footer-bottom text-gray-500 hover:text-bleu1 text-center mt-8">
+                <p>&copy; 2026 ART GAM. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+    <!-- Lightbox Modal -->
+    <div id="videoLightbox"
+        class="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 hidden opacity-0 transition-opacity duration-300">
+        <button id="closeLightbox" class="absolute top-6 right-6 text-white hover:text-bleu1 transition-colors z-[110]">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        <div class="relative w-full max-w-5xl px-4 flex items-center justify-center" style="height: 100vh;">
+            <video id="lightboxVideo" class="w-auto h-auto max-w-full max-h-[85vh] rounded-lg shadow-2xl" controls
+                controlsList="nodownload"></video>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const lightbox = document.getElementById('videoLightbox');
+            const lightboxVideo = document.getElementById('lightboxVideo');
+            const closeBtn = document.getElementById('closeLightbox');
+            const videoCards = document.querySelectorAll('.video-card');
+
+            // Open Lightbox
+            videoCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const videoSrc = card.querySelector('video').getAttribute('src');
+                    lightboxVideo.src = videoSrc;
+
+                    // Show lightbox
+                    lightbox.classList.remove('hidden');
+                    // Small delay to allow display:block to apply before animating opacity
+                    setTimeout(() => {
+                        lightbox.classList.remove('opacity-0');
+                    }, 10);
+
+                    lightboxVideo.play();
+                });
+            });
+
+            // Close Lightbox function
+            const closeLightboxFunc = () => {
+                lightbox.classList.add('opacity-0');
+                lightboxVideo.pause();
+
+                // Wait for transition before hiding
+                setTimeout(() => {
+                    lightbox.classList.add('hidden');
+                    lightboxVideo.src = '';
+                }, 300);
+            };
+
+            // Close events
+            closeBtn.addEventListener('click', closeLightboxFunc);
+
+            lightbox.addEventListener('click', (e) => {
+                // Close if clicking outside the video (on the background)
+                if (e.target === lightbox || e.target.closest('.relative.w-full') === e.target) {
+                    closeLightboxFunc();
+                }
+            });
+
+            // Close on Escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+                    closeLightboxFunc();
+                }
+            });
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', () => {
+                // Jwenn imaj ki gen opacity: 1 (sa ki vizib la)
+                const visibleImg = Array.from(item.querySelectorAll('img')).find(img => {
+                    return window.getComputedStyle(img).opacity === '1';
+                });
+
+                if (visibleImg) {
+                    // Montre imaj sa a nan lightbox la
+                    const lightbox = document.querySelector('.lightbox');
+                    const lightboxImg = lightbox.querySelector('img');
+                    lightboxImg.src = visibleImg.src;
+                    lightbox.classList.add('open');
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>

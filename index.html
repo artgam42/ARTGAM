@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART GAM - Accueil</title>
+    <link rel="icon" type="image/png" href="img_vid/favicon_gam.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bleu1': '#0000b9',
+                        'bleu2': '#00005c',
+                        'gris1': '#f6f6f6',
+                    },
+                    fontFamily: {
+                        'tungsten': ['Tungsten', 'sans-serif'],
+                        'gontserrat': ['Gontserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<body class="bg-white">
+
+    <!-- Floating Elements -->
+    <div class="lang-selector hidden md:flex">
+        <a href="#" class="active">FR</a>
+        <a href="#">EN</a>
+        <a href="#">PT</a>
+    </div>
+
+    <a href="https://wa.me/message/VNTTZXK2H2ECF1" target="_blank" rel="noopener" class="whatsapp-btn"
+        aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span><span></span><span></span>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <a href="index.html">Accueil</a>
+        <a href="artgam.html" class="active-link">Art Gam</a>
+        <a href="branding.html">Branding</a>
+        <a href="flyer.html">Flyer</a>
+        <a href="banner.html">Banner</a>
+        <a href="motion.html">Motion Design</a>
+        <a href="webdesign.html">Web Design</a>
+        <a href="autres.html">Autres Designs</a>
+        <a href="packages.html">Packages</a>
+        <a href="logo120.html">120+ Logo</a>
+    </div>
+
+    <!-- SECTION 0 : Hero -->
+    <header class="hero-section">
+        <div class="w-full flex justify-center mt-4">
+            <img src="img_vid/logogam_noir2.png" alt="ART GAM Logo" class="h-5 md:h-8 opacity-90">
+        </div>
+
+        <div class="hero-words-container text-center w-full mt-20 lg:mt-0">
+            <span class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text">PASSION</span>
+            <span
+                class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text">CRÉATIVITÉ</span>
+            <span
+                class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text">INSPIRATION</span>
+        </div>
+
+        <div class="nav-wrapper">
+            <div class="nav-pill flex items-center gap-4 lg:gap-6 px-6 lg:px-8 py-3">
+                <a href="index.html" class="active-link">Accueil</a>
+                <a href="artgam.html">Art Gam</a>
+                <div class="dropdown relative">
+                    <a href="#" class="dropdown-trigger flex items-center gap-1">
+                        Services
+                        <svg class="w-3 h-3 ml-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="branding.html">Branding</a>
+                        <a href="flyer.html">Flyer</a>
+                        <a href="banner.html">Banner</a>
+                        <a href="motion.html">Motion Design</a>
+                        <a href="webdesign.html">Web Design</a>
+                        <a href="autres.html">Autres Designs</a>
+                    </div>
+                </div>
+                <a href="packages.html">Packages</a>
+                <a href="logo120.html">120+ Logo</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1 : Identité & Outils -->
+        <section class="py-2 md:pt-10 md:pb-10 px-6 mb-10 max-w-6xl mx-auto reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+                <div
+                    class="lg:col-span-5 relative group aspect-[3/4] overflow-hidden w-[300px] md:w-[500px] lg:w-full mx-auto rounded-2xl z-10 justify-center md:justify-start">
+                    <img src="img_vid/artgam.png" alt="Wesch Gamael MEUS"
+                        class="w-full h-full object-cover transition-transform duration-700">
+                </div>
+                <div class="lg:col-span-7 flex flex-col gap-8">
+                    <h2
+                        class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1 leading-none text-center lg:text-left">
+                        WESCH GAMAEL MEUS (ART GAM)</h2>
+                    <div
+                        class="font-gontserrat text-gray-600 leading-relaxed text-lg flex flex-col gap-4 border-l-4 border-bleu1 pl-4 text-justify">
+                        <p>
+                            Designer Graphique & Brand Designer, je conçois des identités visuelles fortes et
+                            mémorables. Avec plus de 25 marques développées et 120 logos créés, j’accompagne les
+                            entreprises dans la construction de leur image, de la stratégie à la réalisation. Mes
+                            compétences en Motion Design, Marketing, Social Media Management et Web Design me permettent
+                            de transformer les idées en solutions performantes et cohérentes, afin de renforcer l’impact
+                            et la valeur de chaque marque. <a href="artgam.html"
+                                class="text-bleu1 underline">More...</a>
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-6">
+                        <img src="img_vid/logiciel/ps.svg" alt="Photoshop"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Adobe Photoshop">
+                        <img src="img_vid/logiciel/ai.svg" alt="Illustrator"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Adobe Illustrator">
+                        <img src="img_vid/logiciel/id.svg" alt="InDesign"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Adobe InDesign">
+                        <img src="img_vid/logiciel/ae.svg" alt="After Effects"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Adobe After Effects">
+                        <img src="img_vid/logiciel/prpro.svg" alt="Premiere Pro"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Adobe Premiere Pro">
+                        <img src="img_vid/logiciel/vscode.svg" alt="VS Code"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Visual Studio Code">
+                        <img src="img_vid/logiciel/antigravity.svg" alt="Antigravity"
+                            class="w-6 md:w-10 h-6 md:h-10 hover:-translate-y-1 transition-transform cursor-pointer"
+                            title="Antigravity">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : Nos Domaines d’Intervention -->
+        <section class="py-14 bg-gris1 px-6 reveal">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                    <a href="branding.html" class="domain-block">
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">BRANDING</h3>
+                    </a>
+                    <a href="flyer.html" class="domain-block">
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">FLYER</h3>
+                    </a>
+                    <a href="banner.html" class="domain-block">
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">BANNER</h3>
+                    </a>
+                    <a href="motion.html" class="domain-block">
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">MOTION</h3>
+                    </a>
+                    <a href="webdesign.html" class="domain-block">
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">WEB DESIGN</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 : Portfolio -->
+        <section class="py-24 px-6 max-w-xl lg:max-w-7xl mx-auto reveal">
+            <div class="text-center">
+                <h3 class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1 mb-8 ">PROJETS RECENTS</h3>
+            </div>
+            <div
+                class="flex flex-wrap justify-center items-center -space-y-8 lg:-space-y-0 lg:-space-x-12 px-4 isolate">
+                <a href="branding.html#reddesigner" class="portfolio-card relative z-50 w-38 lg:w-52">
+                    <img src="img_vid/brand/redmo1.webp" alt="Red Designer">
+                </a>
+                <a href="branding.html#olamel" class="portfolio-card relative z-40 w-38 lg:w-52">
+                    <img src="img_vid/brand/olamel5.webp" alt="olamel">
+                </a>
+                <a href="branding.html#marica" class="portfolio-card relative z-30 w-38 lg:w-52">
+                    <img src="img_vid/brand/maricamo.webp" alt="marica">
+                </a>
+                <a href="branding.html#alagounanie" class="portfolio-card relative z-20 w-38 lg:w-52">
+                    <img src="img_vid/brand/alagoumo5.webp" alt="alagou">
+                </a>
+                <a href="branding.html#strive" class="portfolio-card relative z-10 w-38 lg:w-52">
+                    <img src="img_vid/brand/strivemo.webp" alt="strive">
+                </a>
+                <a href="branding.html#gebro" class="portfolio-card relative z-0 w-38 lg:w-52">
+                    <img src="img_vid/brand/gebromo.webp" alt="gebro">
+                </a>
+            </div>
+
+            <!-- <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="branding.html" class="portfolio-card reveal" data-delay="0">
+                    <img src="img_vid/brand/RED DESIGNER-01.jpg" alt="Red Designer">
+                    <div class="overlay">
+                        <h3>Red Designer</h3>
+                    </div>
+                </a>
+                <a href="branding.html" class="portfolio-card reveal" data-delay="100">
+                    <img src="img_vid/brand/MARICA-Mockup1.jpg" alt="Marica">
+                    <div class="overlay">
+                        <h3>Marica</h3>
+                    </div>
+                </a>
+                <a href="branding.html" class="portfolio-card reveal" data-delay="200">
+                    <img src="img_vid/brand/EFC-Mockup2.jpg" alt="Exploit Ferme Center">
+                    <div class="overlay">
+                        <h3>Exploit Ferme Center</h3>
+                    </div>
+                </a>
+                <a href="branding.html" class="portfolio-card reveal" data-delay="0">
+                    <img src="img_vid/brand/STRIVE-Logo-Mockup2.jpg" alt="Strive">
+                    <div class="overlay">
+                        <h3>Strive</h3>
+                    </div>
+                </a>
+                <a href="branding.html" class="portfolio-card reveal" data-delay="100">
+                    <img src="img_vid/brand/OLAMEL-Mockup4.jpg" alt="Olamel">
+                    <div class="overlay">
+                        <h3>Olamel</h3>
+                    </div>
+                </a>
+                <a href="branding.html" class="portfolio-card reveal" data-delay="200">
+                    <img src="img_vid/brand/ALAGOU-NANIE-MOCKUP2.jpg" alt="Alagou Nanie">
+                    <div class="overlay">
+                        <h3>Alagou Nanie</h3>
+                    </div>
+                </a>
+            </div> -->
+        </section>
+
+        <!-- SECTION 4 : Impact en Chiffres -->
+        <section class="py-14 px-6 border-t bg-gris1 border-b border-gray-100 reveal">
+            <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                <div>
+                    <div class="counter-value" data-target="6" data-suffix="+">0</div>
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">Ans
+                        d'Expérience<br>Professionnelle</p>
+                </div>
+                <div>
+                    <div class="counter-value" data-target="100" data-suffix="+">0</div>
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">Clients<br>Accompagnés
+                    </p>
+                </div>
+                <div>
+                    <div class="counter-value" data-target="1.5" data-suffix="K+">0</div>
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">
+                        Réalisations<br>Globales</p>
+                </div>
+                <div>
+                    <div class="counter-value" data-target="120" data-suffix="+">0</div>
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">Logos<br>Créés</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 : Témoignages -->
+        <section class="py-24 px-6 reveal">
+            <div class="text-center">
+                <h3 class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1">TÉMOIGNAGES CLIENTS</h3>
+            </div>
+            <div class="max-w-6xl mx-auto">
+                <div class="swiper testimonial-swiper w-full mx-auto py-10 px-4">
+                    <div class="swiper-wrapper">
+                        <!-- melschy -->
+                        <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p
+                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                    " Ce designer est l’un des meilleurs professionnels avec lesquels j’ai eu l’occasion
+                                    de collaborer. Il a réalisé les projets MEX509 et MelschyElectronic’s avec un haut
+                                    niveau de qualité, de professionnalisme et un grand respect des délais. Je
+                                    recommande vivement ses services, sans aucune hésitation. "</p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900">Melschisedek JEAN BAPTISTE</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                        PDG MEX509 & MelschyElectronic’s</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- yves -->
+                        <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p
+                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                    " Dans le domaine de la résolution de problématiques visuelles, Art Gam fait figure
+                                    de
+                                    référence. Mon expérience de collaboration avec lui s’est déroulée dans un cadre
+                                    strictement professionnel, marqué par la rigueur, l’exigence et le respect des
+                                    standards élevés de sa pratique. Cette collaboration témoigne d’un environnement de
+                                    travail structuré, orienté vers la qualité et l’excellence des résultats. "
+                                </p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900">Yves-Mary DELISCAT</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                        PDG de YVES PRODUCTIONS</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- jeanfrancois -->
+                        <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p
+                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                    " Wesch Gamaël MEUS est l’un des meilleurs professionnels avec lesquels j’ai eu
+                                    l’occasion
+                                    de collaborer. Il a réalisé pour moi plus de trois projets de branding, notamment
+                                    Extension Média,
+                                    JEACS et Christ Décor, pour ne citer que ceux-là. Il a toujours fait preuve d’un
+                                    grand dynamisme, d’un professionnalisme remarquable et d’un profond respect des
+                                    délais de livraison. Je recommande ses services sans aucune hésitation. Vous pouvez
+                                    lui faire confiance
+                                    en toute sérénité et vous ne le regretterez pas. "
+                                </p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900">Exias Carinnton JEAN FRANÇOIS
+                                    </h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                        PDG de Extension Média</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- client -->
+                        <!-- <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p
+                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                    « Nous avions besoin d'un accompagnement sur mesure... »
+                                </p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900">Sophie Martin</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                        Responsable Marketing</p>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                    <div class="swiper-pagination mt-8"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Fermer">&times;</button>
+        <img src="" alt="">
+    </div>
+
+    <!-- SECTION 6 : Footer -->
+    <footer class="site-footer py-12 mt-auto">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6 mb-2 text-sm">
+                <a href="branding.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Branding</a>
+                <span class="text-gray-300">•</span>
+                <a href="flyer.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Flyer</a>
+                <span class="text-gray-300">•</span>
+                <a href="banner.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Banner</a>
+                <span class="text-gray-300">•</span>
+                <a href="motion.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Motion Design</a>
+                <span class="text-gray-300">•</span>
+                <a href="webdesign.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Web Design</a>
+                <span class="text-gray-300">•</span>
+                <a href="autres.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Autres Designs</a>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-16 pt-8">
+                <a href="index.html"><img src="img_vid/logogam_noir.png" alt="ART GAM"
+                        class="h-5 opacity-70 hover:opacity-100 transition-opacity"></a>
+                <div class="footer-social flex items-center gap-5">
+                    <a href="https://www.instagram.com/artgam_?igsh=ZWxkc3JxZDBneWU0" target="_blank" rel="noopener"
+                        aria-label="Instagram">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                    <a href="https://pin.it/AoRg3YtJl" target="_blank" rel="noopener" aria-label="Pinterest">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@artgam_?_r=1&_t=ZS-96ssHRtAuwa" target="_blank" rel="noopener"
+                        aria-label="TikTok">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.fiverr.com/s/0b4W8bq" target="_blank" rel="noopener" aria-label="Fiverr">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 800 800"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M352.56,192c15.68,0,31.36,0,47.03,0c0,25.87,0,51.74,0,77.75c-13.61,0-26.45-0.06-39.28,0.01c-16.87,0.1-32.35,11.08-36.69,27.29c-2.08,7.77-1.87,16.15-2.76,24.84c70.16,0,139.13,0,208.56,0c0,69.44,0,138.4,0,207.7c17.45,0,34.42,0,51.48,0c0,25.94,0,51.54,0,77.28c-60.43,0-120.63,0-181.02,0c0-25.82,0-51.42,0-77.53c17.53,0,34.86,0,52.16,0c0-43.54,0-86.56,0-129.53c-43.61,0-86.9,0-130.09,0c0,43.35,0,86.38,0,129.75c17.29,0,34.26,0,51.36,0c0,25.94,0,51.54,0,77.53c-1.8,0-3.39,0-4.97,0c-31.49,0-62.98-0.01-94.46,0c-27.3,0.01-54.59,0.06-81.89,0.09c0-25.95,0-51.9,0-77.85c17.24,0,34.48,0,51.71,0c0-43.5,0-86.53,0-129.75c-17.43,0-34.57,0-51.71,0c0-25.95,0-51.9,0-77.85c17.23,0,34.46,0,51.57,0c0.47-9.58,0.31-18.8,1.47-27.85c6.04-47.27,40.05-85.83,86.13-97.85C338.17,194.22,345.42,193.33,352.56,192z" />
+                            <path
+                                d="M495.28,192c1.79,0.51,3.58,1.04,5.37,1.54c19.91,5.54,31.8,25.02,27.73,45.44c-3.79,18.99-22.79,32.9-41.8,30.59c-20.96-2.55-35.94-19.97-34.95-40.65c0.84-17.44,13.68-32.4,30.89-36.01c1.03-0.22,2.02-0.61,3.03-0.92C488.8,192,492.04,192,495.28,192z" />
+                        </svg>
+                    </a>
+                </div>
+                <a href="mailto:mwgamael@gmail.com"
+                    class="text-gray-500 hover:text-bleu1 font-gontserrat text-sm transition-colors">mwgamael@gmail.com</a>
+            </div>
+            <div class="footer-bottom text-gray-500 hover:text-bleu1 text-center mt-8">
+                <p>&copy; 2026 ART GAM. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+    <script>
+        const swiper = new Swiper('.testimonial-swiper', {
+            loop: true,
+            spaceBetween: 30, // Espas ant kat yo
+            autoplay: {
+                delay: 3000, // 3 segonn
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            // Layout responsive
+            breakpoints: {
+                640: { slidesPerView: 1 }, // 1 slide sou mobil
+                768: { slidesPerView: 2 }, // 2 slides sou tablèt
+                1024: { slidesPerView: 3 }, // 3 slides sou òdinatè
+            },
+        });
+    </script>
+</body>
+
+</html>
