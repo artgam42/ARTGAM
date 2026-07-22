@@ -30,10 +30,10 @@
 <body class="bg-white">
 
     <!-- Floating Elements -->
-    <div class="lang-selector hidden md:flex">
-        <a href="#" class="active">FR</a>
-        <a href="#">EN</a>
-        <a href="#">PT</a>
+    <div class="lang-selector flex">
+        <a href="#" class="active" onclick="changeLanguage('fr', event)">FR</a>
+        <a href="#" onclick="changeLanguage('en', event)">EN</a>
+        <a href="#" onclick="changeLanguage('pt', event)">PT</a>
     </div>
 
     <a href="https://wa.me/message/VNTTZXK2H2ECF1" target="_blank" rel="noopener" class="whatsapp-btn"
@@ -51,16 +51,16 @@
 
     <!-- Mobile Nav Overlay -->
     <div class="mobile-nav-overlay" id="mobileNavOverlay">
-        <a href="index.html">Accueil</a>
-        <a href="artgam.html">Art Gam</a>
-        <a href="branding.html">Branding</a>
-        <a href="flyer.html">Flyer</a>
-        <a href="banner.html">Banner</a>
-        <a href="motion.html">Motion Design</a>
-        <a href="webdesign.html">Web Design</a>
-        <a href="autres.html">Autres Designs</a>
-        <a href="packages.html">Packages</a>
-        <a href="logo120.html">120+ Logo</a>
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="artgam.html" data-i18n="nav.artgam">Art Gam</a>
+        <a href="branding.html" data-i18n="nav.branding">Branding</a>
+        <a href="flyer.html" data-i18n="nav.flyer">Flyer</a>
+        <a href="banner.html" data-i18n="nav.banner">Banner</a>
+        <a href="motion.html" data-i18n="nav.motion">Motion Design</a>
+        <a href="webdesign.html" data-i18n="nav.webdesign">Web Design</a>
+        <a href="autres.html" data-i18n="nav.autres">Autres Designs</a>
+        <a href="packages.html" data-i18n="nav.packages">Packages</a>
+        <a href="logo120.html" data-i18n="nav.logo120">120+ Logo</a>
     </div>
 
     <!-- INTERNAL HEADER -->
@@ -73,8 +73,8 @@
 
             <!-- Nav Pill (Desktop) -->
             <div class="nav-pill hidden lg:flex items-center gap-6 px-8 py-3">
-                <a href="index.html">Accueil</a>
-                <a href="artgam.html">Art Gam</a>
+                <a href="index.html" data-i18n="nav.home">Accueil</a>
+                <a href="artgam.html" data-i18n="nav.artgam">Art Gam</a>
                 <div class="dropdown relative">
                     <a href="#" class="dropdown-trigger flex items-center gap-1">
                         Services
@@ -83,16 +83,16 @@
                         </svg>
                     </a>
                     <div class="dropdown-menu">
-                        <a href="branding.html">Branding</a>
-                        <a href="flyer.html">Flyer</a>
-                        <a href="banner.html">Banner</a>
-                        <a href="motion.html">Motion Design</a>
-                        <a href="webdesign.html" class="active-link">Web Design</a>
-                        <a href="autres.html">Autres Designs</a>
+                        <a href="branding.html" data-i18n="nav.branding">Branding</a>
+                        <a href="flyer.html" data-i18n="nav.flyer">Flyer</a>
+                        <a href="banner.html" data-i18n="nav.banner">Banner</a>
+                        <a href="motion.html" data-i18n="nav.motion">Motion Design</a>
+                        <a href="webdesign.html" class="active-link" data-i18n="nav.webdesign">Web Design</a>
+                        <a href="autres.html" data-i18n="nav.autres">Autres Designs</a>
                     </div>
                 </div>
-                <a href="packages.html">Packages</a>
-                <a href="logo120.html">120+ Logo</a>
+                <a href="packages.html" data-i18n="nav.packages">Packages</a>
+                <a href="logo120.html" data-i18n="nav.logo120">120+ Logo</a>
             </div>
 
             <!-- Page Title -->
@@ -130,7 +130,7 @@
                         Créé en mai 2026, le site de La Clinique Dermatologique est une vitrine professionnelle dédiée
                         aux soins de la peau, intégrant un formulaire de contact simple et efficace.
                     </p>
-                    <a href="https://www.lacliniquedermatologique.com/index.html"
+                    <a href="https://www.lacliniquedermatologique.com/index"
                         class="cta-btn inline-block px-8 py-3 text-sm">Visiter le
                         site</a>
                 </div>
@@ -152,7 +152,8 @@
                         Déployé en mai 2026, ALAGOU NANIE est un site vitrine dédié aux services de traiteur, présentant
                         ses offres culinaires et permettant la commande en ligne de produits faits maison.
                     </p>
-                    <a href="#" class="cta-btn inline-block px-8 py-3 text-sm">Visiter le
+                    <a href="https://www.alagounanie.rest/#accueil"
+                        class="cta-btn inline-block px-8 py-3 text-sm">Visiter le
                         site</a>
                 </div>
             </div>
@@ -238,6 +239,7 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/i18n.js"></script>
 </body>
 
 </html>

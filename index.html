@@ -32,10 +32,10 @@
 <body class="bg-white">
 
     <!-- Floating Elements -->
-    <div class="lang-selector hidden md:flex">
-        <a href="#" class="active">FR</a>
-        <a href="#">EN</a>
-        <a href="#">PT</a>
+    <div class="lang-selector flex">
+        <a href="#" class="active" onclick="changeLanguage('fr', event)">FR</a>
+        <a href="#" onclick="changeLanguage('en', event)">EN</a>
+        <a href="#" onclick="changeLanguage('pt', event)">PT</a>
     </div>
 
     <a href="https://wa.me/message/VNTTZXK2H2ECF1" target="_blank" rel="noopener" class="whatsapp-btn"
@@ -53,16 +53,16 @@
 
     <!-- Mobile Nav Overlay -->
     <div class="mobile-nav-overlay" id="mobileNavOverlay">
-        <a href="index.html">Accueil</a>
-        <a href="artgam.html" class="active-link">Art Gam</a>
-        <a href="branding.html">Branding</a>
-        <a href="flyer.html">Flyer</a>
-        <a href="banner.html">Banner</a>
-        <a href="motion.html">Motion Design</a>
-        <a href="webdesign.html">Web Design</a>
-        <a href="autres.html">Autres Designs</a>
-        <a href="packages.html">Packages</a>
-        <a href="logo120.html">120+ Logo</a>
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="artgam.html" class="active-link" data-i18n="nav.artgam">Art Gam</a>
+        <a href="branding.html" data-i18n="nav.branding">Branding</a>
+        <a href="flyer.html" data-i18n="nav.flyer">Flyer</a>
+        <a href="banner.html" data-i18n="nav.banner">Banner</a>
+        <a href="motion.html" data-i18n="nav.motion">Motion Design</a>
+        <a href="webdesign.html" data-i18n="nav.webdesign">Web Design</a>
+        <a href="autres.html" data-i18n="nav.autres">Autres Designs</a>
+        <a href="packages.html" data-i18n="nav.packages">Packages</a>
+        <a href="logo120.html" data-i18n="nav.logo120">120+ Logo</a>
     </div>
 
     <!-- SECTION 0 : Hero -->
@@ -72,17 +72,18 @@
         </div>
 
         <div class="hero-words-container text-center w-full mt-20 lg:mt-0">
-            <span class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text">PASSION</span>
-            <span
-                class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text">CRÉATIVITÉ</span>
-            <span
-                class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text">INSPIRATION</span>
+            <span class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text"
+                data-i18n="index.hero.word1">PASSION</span>
+            <span class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text"
+                data-i18n="index.hero.word2">CRÉATIVITÉ</span>
+            <span class="hero-word text-6xl md:text-7xl lg:text-8xl font-tungsten text-bleu1 grain-text"
+                data-i18n="index.hero.word3">INSPIRATION</span>
         </div>
 
         <div class="nav-wrapper">
             <div class="nav-pill flex items-center gap-4 lg:gap-6 px-6 lg:px-8 py-3">
-                <a href="index.html" class="active-link">Accueil</a>
-                <a href="artgam.html">Art Gam</a>
+                <a href="index.html" class="active-link" data-i18n="nav.home">Accueil</a>
+                <a href="artgam.html" data-i18n="nav.artgam">Art Gam</a>
                 <div class="dropdown relative">
                     <a href="#" class="dropdown-trigger flex items-center gap-1">
                         Services
@@ -91,16 +92,16 @@
                         </svg>
                     </a>
                     <div class="dropdown-menu">
-                        <a href="branding.html">Branding</a>
-                        <a href="flyer.html">Flyer</a>
-                        <a href="banner.html">Banner</a>
-                        <a href="motion.html">Motion Design</a>
-                        <a href="webdesign.html">Web Design</a>
-                        <a href="autres.html">Autres Designs</a>
+                        <a href="branding.html" data-i18n="nav.branding">Branding</a>
+                        <a href="flyer.html" data-i18n="nav.flyer">Flyer</a>
+                        <a href="banner.html" data-i18n="nav.banner">Banner</a>
+                        <a href="motion.html" data-i18n="nav.motion">Motion Design</a>
+                        <a href="webdesign.html" data-i18n="nav.webdesign">Web Design</a>
+                        <a href="autres.html" data-i18n="nav.autres">Autres Designs</a>
                     </div>
                 </div>
-                <a href="packages.html">Packages</a>
-                <a href="logo120.html">120+ Logo</a>
+                <a href="packages.html" data-i18n="nav.packages">Packages</a>
+                <a href="logo120.html" data-i18n="nav.logo120">120+ Logo</a>
             </div>
         </div>
     </header>
@@ -118,16 +119,16 @@
                     <h2
                         class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1 leading-none text-center lg:text-left">
                         WESCH GAMAEL MEUS (ART GAM)</h2>
-                    <div
-                        class="font-gontserrat text-gray-600 leading-relaxed text-lg flex flex-col gap-4 border-l-4 border-bleu1 pl-4 text-justify">
+                    <div class="font-gontserrat text-gray-600 leading-relaxed text-lg flex flex-col gap-4 border-l-4 border-bleu1 pl-4 text-justify"
+                        data-i18n="index.hero.description">
                         <p>
                             Designer Graphique & Brand Designer, je conçois des identités visuelles fortes et
                             mémorables. Avec plus de 25 marques développées et 120 logos créés, j’accompagne les
                             entreprises dans la construction de leur image, de la stratégie à la réalisation. Mes
                             compétences en Motion Design, Marketing, Social Media Management et Web Design me permettent
                             de transformer les idées en solutions performantes et cohérentes, afin de renforcer l’impact
-                            et la valeur de chaque marque. <a href="artgam.html"
-                                class="text-bleu1 underline">More...</a>
+                            et la valeur de chaque marque. <a href="artgam.html" class="text-bleu1 underline"
+                                data-i18n="index.hero.more">More...</a>
                         </p>
                     </div>
                     <div class="flex flex-wrap justify-center lg:justify-start gap-6">
@@ -162,19 +163,20 @@
             <div class="max-w-7xl mx-auto">
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
                     <a href="branding.html" class="domain-block">
-                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">BRANDING</h3>
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text" data-i18n="nav.branding">BRANDING</h3>
                     </a>
                     <a href="flyer.html" class="domain-block">
-                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">FLYER</h3>
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text" data-i18n="nav.flyer">FLYER</h3>
                     </a>
                     <a href="banner.html" class="domain-block">
-                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">BANNER</h3>
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text" data-i18n="nav.banner">BANNER</h3>
                     </a>
                     <a href="motion.html" class="domain-block">
-                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">MOTION</h3>
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text" data-i18n="nav.motion">MOTION</h3>
                     </a>
                     <a href="webdesign.html" class="domain-block">
-                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text">WEB DESIGN</h3>
+                        <h3 class="text-2xl md:text-3xl font-tungsten grain-text" data-i18n="nav.webdesign">WEB
+                            DESIGN</h3>
                     </a>
                 </div>
             </div>
@@ -183,7 +185,8 @@
         <!-- SECTION 3 : Portfolio -->
         <section class="py-24 px-6 max-w-xl lg:max-w-7xl mx-auto reveal">
             <div class="text-center">
-                <h3 class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1 mb-8 ">PROJETS RECENTS</h3>
+                <h3 class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1 mb-8"
+                    data-i18n="index.portfolio.title">PROJETS RECENTS</h3>
             </div>
             <div
                 class="flex flex-wrap justify-center items-center -space-y-8 lg:-space-y-0 lg:-space-x-12 px-4 isolate">
@@ -252,22 +255,26 @@
             <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
                 <div>
                     <div class="counter-value" data-target="6" data-suffix="+">0</div>
-                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">Ans
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide"
+                        data-i18n="index.stats.experience">Ans
                         d'Expérience<br>Professionnelle</p>
                 </div>
                 <div>
                     <div class="counter-value" data-target="100" data-suffix="+">0</div>
-                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">Clients<br>Accompagnés
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide"
+                        data-i18n="index.stats.clients">Clients<br>Accompagnés
                     </p>
                 </div>
                 <div>
                     <div class="counter-value" data-target="1.5" data-suffix="K+">0</div>
-                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide"
+                        data-i18n="index.stats.projects">
                         Réalisations<br>Globales</p>
                 </div>
                 <div>
                     <div class="counter-value" data-target="120" data-suffix="+">0</div>
-                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide">Logos<br>Créés</p>
+                    <p class="font-gontserrat text-sm text-gray-500 mt-2 uppercase tracking-wide"
+                        data-i18n="index.stats.logos">Logos<br>Créés</p>
                 </div>
             </div>
         </section>
@@ -275,7 +282,8 @@
         <!-- SECTION 5 : Témoignages -->
         <section class="py-24 px-6 reveal">
             <div class="text-center">
-                <h3 class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1">TÉMOIGNAGES</h3>
+                <h3 class="text-2xl md:text-3xl font-tungsten grain-text text-bleu1"
+                    data-i18n="index.testimonials.title">TÉMOIGNAGES</h3>
             </div>
             <div class="max-w-6xl mx-auto">
                 <div class="swiper testimonial-swiper w-full mx-auto py-10 px-4">
@@ -283,15 +291,17 @@
                         <!-- melschy -->
                         <div class="swiper-slide h-auto">
                             <div class="testimonial-card">
-                                <p
-                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial1.text">
                                     " Ce designer est l’un des meilleurs professionnels avec lesquels j’ai eu l’occasion
                                     de collaborer. Il a réalisé les projets MEX509 et MelschyElectronic’s avec un haut
                                     niveau de qualité, de professionnalisme et un grand respect des délais. Je
                                     recommande vivement ses services, sans aucune hésitation. "</p>
                                 <div>
-                                    <h4 class="font-gontserrat font-bold text-gray-900">Melschisedek JEAN BAPTISTE</h4>
-                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial1.author">Melschisedek JEAN BAPTISTE</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial1.role">
                                         PDG MEX509 & MelschyElectronic’s</p>
                                 </div>
                             </div>
@@ -299,8 +309,8 @@
                         <!-- yves -->
                         <div class="swiper-slide h-auto">
                             <div class="testimonial-card">
-                                <p
-                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial2.text">
                                     " Dans le domaine de la résolution de problématiques visuelles, Art Gam fait figure
                                     de
                                     référence. Mon expérience de collaboration avec lui s’est déroulée dans un cadre
@@ -309,8 +319,10 @@
                                     travail structuré, orienté vers la qualité et l’excellence des résultats. "
                                 </p>
                                 <div>
-                                    <h4 class="font-gontserrat font-bold text-gray-900">Yves-Mary DELISCAT</h4>
-                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial2.author">Yves-Mary DELISCAT</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial2.role">
                                         PDG de YVES PRODUCTIONS</p>
                                 </div>
                             </div>
@@ -318,8 +330,8 @@
                         <!-- jeanfrancois -->
                         <div class="swiper-slide h-auto">
                             <div class="testimonial-card">
-                                <p
-                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial3.text">
                                     " Wesch Gamaël MEUS est l’un des meilleurs professionnels avec lesquels j’ai eu
                                     l’occasion
                                     de collaborer. Il a réalisé pour moi plus de trois projets de branding, notamment
@@ -331,9 +343,11 @@
                                     en toute sérénité et vous ne le regretterez pas. "
                                 </p>
                                 <div>
-                                    <h4 class="font-gontserrat font-bold text-gray-900">Exias Carinnton JEAN FRANÇOIS
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial3.author">Exias Carinnton JEAN FRANÇOIS
                                     </h4>
-                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial3.role">
                                         PDG de Extension Média</p>
                                 </div>
                             </div>
@@ -341,8 +355,8 @@
                         <!-- gabart -->
                         <div class="swiper-slide h-auto">
                             <div class="testimonial-card">
-                                <p
-                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial4.text">
                                     " Je recommande vivement Wesch Gamaël MEUS. Son travail est toujours
                                     soigné, professionnel et réalisé avec une grande attention aux moindres détails. Ce
                                     que j'apprécie particulièrement, c'est son respect des délais : il livre toujours
@@ -356,8 +370,10 @@
                                     en toute sérénité. Je le recommande sans hésitation à 100%! "
                                 </p>
                                 <div>
-                                    <h4 class="font-gontserrat font-bold text-gray-900">Zic GABRIEL</h4>
-                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial4.author">Zic GABRIEL</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial4.role">
                                         CEO of GABART STUDIO</p>
                                 </div>
                             </div>
@@ -365,8 +381,8 @@
                         <!-- wifwenson -->
                         <div class="swiper-slide h-auto">
                             <div class="testimonial-card">
-                                <p
-                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial5.text">
                                     " La nature est une œuvre d’art, mais entre les mains d’un véritable artiste, elle
                                     révèle toute sa splendeur. ART GAM est de ceux qui vivent pour créer. Depuis
                                     toujours, Gamaël nourrit une passion profonde pour l’art, qu’il exprime à travers
@@ -378,17 +394,19 @@
                                     véritable génie de la création. "
                                 </p>
                                 <div>
-                                    <h4 class="font-gontserrat font-bold text-gray-900">Wifwenson VOLCY</h4>
-                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial5.author">Wifwenson VOLCY</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial5.role">
                                         CEO of WV ENTERPRISE</p>
                                 </div>
                             </div>
                         </div>
-                        <!-- wifwenson -->
+                        <!-- coach ricky -->
                         <div class="swiper-slide h-auto">
                             <div class="testimonial-card">
-                                <p
-                                    class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial6.text">
                                     " Je travaille avec Art Gam depuis 2022. Il a déjà réalisé plusieurs créations
                                     graphiques pour moi, notamment des logos, des flyers et bien d'autres supports. J'ai
                                     toujours été entièrement satisfait du résultat. Il me suffit de lui présenter mon
@@ -397,9 +415,78 @@
                                     exceptionnel. "
                                 </p>
                                 <div>
-                                    <h4 class="font-gontserrat font-bold text-gray-900">Erickson Ricky EUGENE</h4>
-                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1">
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial6.author">Erickson Ricky EUGENE</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial6.role">
                                         CEO of BOULPIK TRADING</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- jessy mak -->
+                        <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial7.text">
+                                    " J’ai eu le privilège de collaborer avec Art Gam dans un cadre professionnel. Tout
+                                    au long de notre collaboration, j’ai découvert une personne sérieuse, créative et
+                                    passionnée par son travail. Il a réalisé plusieurs de nos projets les plus
+                                    importants, notamment les logos de JJpromo Media L’Évangélique, de Micro en Louange
+                                    et de CBL. Son professionnalisme, son sens du détail et son engagement envers la
+                                    qualité se reflètent dans chacune de ses réalisations. Travailler avec lui a été une
+                                    expérience enrichissante, et je recommande vivement ses services à toute personne à
+                                    la recherche d’un travail soigné, créatif et de grande qualité. "
+                                </p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial7.author">Jessy Mak Benson NOËL</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial7.role">
+                                        DG JJ PROMO MEDIA L'EVANGILE</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- lito -->
+                        <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial8.text">
+                                    " Il existe des graphistes qui exécutent des commandes. Et il y a ceux qui racontent
+                                    une histoire. Lui fait partie de la deuxième catégorie. Chaque projet révèle une
+                                    identité, une émotion, une vision. Son perfectionnisme n'est pas un détail, c'est sa
+                                    signature. Il affine chaque création jusqu'à trouver l'équilibre entre style, sens
+                                    et qualité. Il n'est peut-être pas le graphiste le plus connu, mais il possède une
+                                    vraie identité. Il casse les codes, crée son propre univers et construit une
+                                    relation de confiance qui se ressent autant dans son travail que dans la
+                                    satisfaction de ses clients. "
+                                </p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial8.author">Bryandy Ezeckielito PIERRE</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial8.role">
+                                        PHOTOGRAPHE & PDG DE LIZAY</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- billiente -->
+                        <div class="swiper-slide h-auto">
+                            <div class="testimonial-card">
+                                <p class="font-gontserrat text-gray-600 mb-6 italic text-sm leading-relaxed relative z-10 text-justify"
+                                    data-i18n="index.testimonial9.text">
+                                    " Chaque domaine a ces personnes qui font ce qu’elles ont à faire avec excellence,
+                                    sans avoir besoin de gloire ni d’hommages. Je considère GAM comme l'un de ces héros
+                                    de l'ombre, et je n’ai aucune gêne à dire qu'il est mon mentor en design graphique.
+                                    Cet homme a l'amour de ce qu'il fait, et ce qu'il fait le lui rend bien. C’est grâce
+                                    à sa patience qu’aujourd’hui, je peux lever la tête et dire avec fierté que je suis
+                                    brand designer "
+                                </p>
+                                <div>
+                                    <h4 class="font-gontserrat font-bold text-gray-900"
+                                        data-i18n="index.testimonial9.author">Hervey Lohn Eden DESTIN</h4>
+                                    <p class="font-gontserrat text-xs text-bleu1 uppercase tracking-wider mt-1"
+                                        data-i18n="index.testimonial9.role">
+                                        CEO of HAITIANPUNCH & BILLIENTE</p>
                                 </div>
                             </div>
                         </div>
@@ -420,17 +507,23 @@
     <footer class="site-footer py-12 mt-auto">
         <div class="max-w-6xl mx-auto px-6">
             <div class="flex flex-wrap justify-center gap-3 md:gap-6 mb-2 text-sm">
-                <a href="branding.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Branding</a>
+                <a href="branding.html" class="text-gray-500 hover:text-bleu1 font-gontserrat"
+                    data-i18n="footer.branding">Branding</a>
                 <span class="text-gray-300">•</span>
-                <a href="flyer.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Flyer</a>
+                <a href="flyer.html" class="text-gray-500 hover:text-bleu1 font-gontserrat"
+                    data-i18n="footer.flyer">Flyer</a>
                 <span class="text-gray-300">•</span>
-                <a href="banner.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Banner</a>
+                <a href="banner.html" class="text-gray-500 hover:text-bleu1 font-gontserrat"
+                    data-i18n="footer.banner">Banner</a>
                 <span class="text-gray-300">•</span>
-                <a href="motion.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Motion Design</a>
+                <a href="motion.html" class="text-gray-500 hover:text-bleu1 font-gontserrat"
+                    data-i18n="footer.motion">Motion Design</a>
                 <span class="text-gray-300">•</span>
-                <a href="webdesign.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Web Design</a>
+                <a href="webdesign.html" class="text-gray-500 hover:text-bleu1 font-gontserrat"
+                    data-i18n="footer.webdesign">Web Design</a>
                 <span class="text-gray-300">•</span>
-                <a href="autres.html" class="text-gray-500 hover:text-bleu1 font-gontserrat">Autres Designs</a>
+                <a href="autres.html" class="text-gray-500 hover:text-bleu1 font-gontserrat"
+                    data-i18n="footer.autres">Autres Designs</a>
             </div>
             <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-16 pt-8">
                 <a href="index.html"><img src="img_vid/logogam_noir.png" alt="ART GAM"
@@ -470,12 +563,13 @@
                     class="text-gray-500 hover:text-bleu1 font-gontserrat text-sm transition-colors">mwgamael@gmail.com</a>
             </div>
             <div class="footer-bottom text-gray-500 hover:text-bleu1 text-center mt-8">
-                <p>&copy; 2026 ART GAM. Tous droits réservés.</p>
+                <p data-i18n="footer.rights">&copy; 2026 ART GAM. Tous droits réservés.</p>
             </div>
         </div>
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/i18n.js"></script>
 
     <script>
         const swiper = new Swiper('.testimonial-swiper', {
