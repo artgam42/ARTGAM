@@ -1,5 +1,6 @@
 {
   "fr": {
+    /* index.html */
     "nav.home": "Accueil",
     "nav.artgam": "Art Gam",
     "nav.services": "Services",
@@ -49,7 +50,126 @@
     "index.testimonial8.role": "PHOTOGRAPHE & PDG DE LIZAY",
     "index.testimonial9.text": "\" Chaque domaine a ces personnes qui font ce qu’elles ont à faire avec excellence, sans avoir besoin de gloire ni d’hommages. Je considère GAM comme l'un de ces héros de l'ombre, et je n’ai aucune gêne à dire qu'il est mon mentor en design graphique. Cet homme a l'amour de ce qu'il fait, et ce qu'il fait le lui rend bien. C’est grâce à sa patience qu’aujourd’hui, je peux lever la tête et dire avec fierté que je suis brand designer \"",
     "index.testimonial9.author": "Hervey Lohn Eden DESTIN",
-    "index.testimonial9.role": "CEO of HAITIANPUNCH & BILLIENTE"
+    "index.testimonial9.role": "CEO of HAITIANPUNCH & BILLIENTE",
+    /* artgam */
+    "artgam.intro.p1": "Né à Port-au-Prince le 24 juillet 1994, de parents originaires de Ganthier, Wesch Gamaël MEUS, connu sous l'identité d'ART GAM, a grandi en traçant son chemin entre le bas de la ville, les rues de Delmas et de Petion-Ville (Les vacances à Ganthier). En l'absence d'un entourage structuré pour orienter sa carrière, son enfance et son adolescence ont été le théâtre d'une exploration pure, collective et insatiable.",
+    "artgam.intro.p2": "Accompagné de ses frères, il passe ses jeunes années à expérimenter tout ce qui lui tombe sous la main : inventer des jeux, toucher à l'électricité, démonter des appareils électroniques, réparer des radios, reproduire des dessins ou encore écrire de la poésie et des textes musicaux dès 2005. Toujours classé parmi les meilleurs élèves, Gamaël ne se considérait pas comme un surdoué, mais plutôt comme un esprit doté d'une rare capacité d'adaptation et d'un apprentissage rapide. C’est cet instinct universel qui l'a naturellement guidé vers l’image.",
+    "artgam.voyage.title": "Le voyage numérique",
+    "artgam.voyage.p1": "Tout commence réellement en 2013. Armé d'un simple téléphone coulissant Samsung, il s'amuse à capturer des instants, monter de courtes vidéos et retoucher ses photos en y ajoutant des mots. En 2015, l'arrivée de son premier smartphone et de l'application PicsArt change la donne. Il pousse l'outil dans ses derniers retranchements : détourage, gestion des arrière-plans, filtres de flou, étalonnage des couleurs et création de ses premières affiches et logos. Pour lui, le secret ne résidait pas dans l'application elle-même, mais dans la compréhension profonde de la fonction de chaque outil pour résoudre un problème visuel. C’est en 2018 qu'il accède à son premier ordinateur portable. Son grand frère y installe Photoshop. Grâce à la gymnastique logique acquise sur mobile, l’adaptation au logiciel de référence se fait avec une aisance déconcertante. Pourtant, il travaille toujours dans l'ombre, par pure passion. Ce n'est qu'à la fin de l'année 2019 qu'il découvre et pose enfin un mot sur ce qu'il fait de sa vie : Graphiste. Poussé et félicité par ses proches, il décide qu'il est temps de professionnaliser ce talent brut.",
+    "artgam.saut.title": "Le saut professionnel",
+    "artgam.saut.p1": "En janvier 2020, Gamaël intègre le centre de formation Procenter. Moins pour apprendre les logiciels, qu’il dominait déjà, que pour s'imprégner des codes corporatifs, comprendre le marché et bâtir un réseau (networking). Les années 2020 et 2021 exigent d'immenses sacrifices. Pour être à la hauteur de ses ambitions, il pratique jour et nuit. N'attendant pas que les clients frappent à sa porte, il crée ses propres opportunités. Avec ses frères, il multiplie les projets entrepreneuriaux : un atelier d'artisanat, la création de covers musicales, et même une boutique agricole, projets pour lesquels il assure l'intégralité du travail visuel et du design. En guise de pratique, il conçoit tout : des badges aux cartes de visite, flyers, certificats, bannières, logos, etc. Sa collaboration stratégique avec l'agence JJ PROMO a contribué à son avancement. Dès lors, Gamaël n'a jamais cessé d'apprendre : il a approfondi ses connaissances en design graphique, s'est formé à d'autres compétences connexes, et a accumulé une riche expérience, tant à travers la création de ses propres projets et entreprises qu'en collaborant avec d'autres professionnels.",
+    "artgam.justart.title": "JUST ART",
+    "artgam.justart.p1": "Aujourd'hui, ART GAM est le fondateur de l'agence JUST ART, créée au début de l'année 2025. Fort d'un écosystème de professionnels connectés, il a transformé ses années d'expériences personnelles et de collaborations en une machine à propulser les entreprises. Avec un bilan solide de plus de 25 marques déployées, 120 logos créés, 1 500 conceptions graphiques finalisées et plus de 100 clients (particuliers, créateurs de contenu et institutions), il maîtrise désormais toute la chaîne de production visuelle. De la stratégie de marque initiale au Web Design, en passant par la création de contenu et la gestion des réseaux sociaux, JUST ART traduit les idées en performances. La force d'ART GAM ? Une créativité viscérale née du tâtonnement de l'enfance, aujourd'hui exécutée avec une rigueur corporative absolue.",
+    "artgam.logiciels.title": "LOGICIELS MAÎTRISÉS",
+    "artgam.update": "Mise à jour : Juillet 2026",
+    "artgam.parcours.academique": "Parcours Académique",
+    "artgam.parcours.professionnel": "Parcours Professionnel",
+    "artgam.present": "Présent",
+    "artgam.role.fondateur_manager": "Fondateur & manager",
+    "artgam.role.collaborateur_graphiste": "Collaborateur & graphiste",
+    "artgam.role.graphiste_senior": "Graphiste senior",
+    "artgam.role.fondateur_pdg": "Fondateur, PDG & graphiste",
+    "artgam.role.cofondateur_graphiste": "Co-fondateur & graphiste",
+    "artgam.role.professeur": "Professeur en infographie",
+    "artgam.role.graphiste_moderateur": "Graphiste & modérateur",
+    "artgam.role.graphiste": "Graphiste",
+    "artgam.role.fondateur_gerant": "Fondateur, gérant principal & graphiste",
+    "artgam.role.cofondateur_dg": "Co-fondateur, directeur général & graphiste",
+    "artgam.role.red_designer": "Graphic designer, web designer & stratège digital",
+    "artgam.edu.domestika": "After Effects, POD, Logo & Branding, Intelligence Artificielle",
+    "artgam.edu.edcreative": "Création Site Web & Marketing Digital",
+    "artgam.edu.gareth": "Cours complet sur After Effects",
+    "artgam.edu.boulpik": "Trading (Smart Money Concept)",
+    "artgam.edu.grafi1": "Photoshop, Illustrator & Branding",
+    "artgam.edu.grafi2": "Animation 3D, Maya & Z-Brush (Formation inachevée)",
+    "artgam.edu.procenter": "Infographie (Photoshop, Illustrator & InDesign)",
+    "artgam.edu.uni": "Faculté des Sciences Agronomiques",
+    /* branding */
+    "branding.label.logo": "LOGO PRINCIPAL - VARIATIONS - MONOCHROME",
+    "branding.label.palette": "PALETTE DE COULEUR",
+    "branding.label.typo": "TYPOGRAPHIE",
+    "branding.label.font1": "Font Principal",
+    "branding.label.font2": "Font Secondaire",
+    "branding.label.app": "APPLICATION DU LOGO",
+    "branding.label.com": "COMMUNICATION VISUELLE",
+    "branding.label.com_app": "APPLICATION & COMMUNICATION VISUELLE",
+    "branding.label.motion": "MOTION DESIGN",
+    "branding.label.anim": "ANIMATION DU LOGO",
+    "branding.label.collection": "COLLECTION",
+    "branding.label.tshirt": "T-SHIRT",
+    "branding.label.sante": "ASSURANCE SANTE",
+    "branding.label.servcomm": "SERVICES DE COMM.",
+    "branding.desc.reddesigner": "RED DESIGNER est une plateforme e-commerce lancée en avril 2026, spécialisée dans le textile et les accessoires en Print On Demand. Notre mission a été de concevoir une identité visuelle dynamique capable de fusionner l'audace graphique avec une infrastructure de vente totalement automatisée. Ce système, porté par l'énergie du rouge, assure une cohérence de marque percutante, du catalogue numérique jusqu'au packaging final. Une alliance stratégique entre créativité brute et performance commerciale moderne.",
+    "branding.desc.olamel": "OLAMEL est une institution médicale de référence conçue pour répondre aux défis structurels du système de santé haïtien à travers une approche de proximité. Notre mission a consisté à bâtir une identité visuelle forte et crédible, capable de restaurer la relation de confiance entre la polyclinique et ses patients dans un environnement saturé de désinformation. Ce projet constitue une alliance stratégique entre expertise clinique et innovation digitale pour une santé plus proche de tous.",
+    "branding.desc.marica": "MARICA est une entreprise d'excellence dédiée à l'art culinaire et à la valorisation des saveurs authentiques haïtiennes. Notre mission a consisté à professionnaliser l'image de produits traditionnels (tels que le manba, le crémas ou le pain patate) pour les propulser vers un marché haut de gamme. En fusionnant l'esthétique artisanale avec un design institutionnel moderne, nous avons créé une identité visuelle qui célèbre le terroir tout en garantissant une crédibilité commerciale absolue. Une signature visuelle savoureuse qui transforme chaque produit en une expérience de luxe.",
+    "branding.desc.alagou": "ALAGOU NANIE transcende l'art culinaire pour devenir une véritable passion de famille. Entre recettes authentiques et décoration événementielle, nous avons conçu une identité visuelle qui sublime chaque saveur, des condiments faits maison aux pâtisseries fines. Une signature mémorable où la fraîcheur des ingrédients rencontre l'élégance du design. Le goût qui reste en mémoire, désormais porté par une image de marque d'excellence.",
+    "branding.desc.strive": "STRIVE est une agence de pointe spécialisée dans le développement web et le marketing digital, conçue pour transformer l'ambition en résultats concrets Fidèle à son nom, la plateforme incarne la persévérance et l'effort stratégique nécessaires pour atteindre l'excellence dans un écosystème numérique compétitif. Nous avons bâti une identité visuelle forte et institutionnelle qui reflète la puissance de l'innovation et l'engagement envers la croissance durable de nos partenaires.",
+    "branding.desc.big": "BIG (Best Impact Group) est votre allié technologique de confiance, spécialisé dans les appareils et accessoires qui rendent votre quotidien plus fluide et connecté. Nous avons conçu une identité chaleureuse et dynamique qui place l'utilisateur au cœur de l'innovation, transformant chaque achat en une expérience simple, humaine et accessible. Bien plus qu’une boutique, nous sommes une équipe passionnée, déterminée à mettre le meilleur de la technologie à votre portée avec proximité et savoir-faire. Parce qu’ensemble, nous créons le meilleur impact pour votre avenir numérique.",
+    "branding.desc.gebro": "GEBRO est une agence de communication visuelle 360° dédiée à la centralisation stratégique de l'image de marque. Nous éliminons la fragmentation créative en devenant l'unique point de contact pour chaque besoin institutionnel. Cette synergie garantit une harmonie visuelle absolue et une efficacité opérationnelle sans compromis. Une structure d’excellence conçue pour propulser l'identité des grandes entreprises.",
+    "branding.desc.laflore": "LA FLORE PEPINIERE est une marque spécialisée dans la vente de végétaux et l'aménagement paysager sur mesure. Notre intervention a consisté à professionnaliser l'image de la marque en fusionnant la fraîcheur organique de la nature avec un design institutionnel épuré. Cette nouvelle identité transforme chaque espace vert en une véritable signature de prestige, inspirant confiance et sérénité. Une alliance parfaite entre esthétique naturelle et rigueur corporative.",
+    "branding.desc.exploit": "EXPLOIT FERME CENTER est une entreprise de premier plan dédiée à la modernisation et à l'excellence du secteur agro-industriel. Notre mission a consisté à concevoir une identité visuelle robuste et institutionnelle, capable de briser les codes traditionnels de l'agriculture pour imposer une image de marque forte et fiable. En fusionnant des éléments organiques avec une structure de design épurée, nous avons transformé la perception de l'exploitation pour en faire un leader incontournable de la production locale. Une signature visuelle d'impact qui allie parfaitement la puissance de la nature à la rigueur de l'innovation corporative.",
+    /* webdesign */
+    "webdesign.btn.home": "Page d'accueil",
+    "webdesign.btn.visit": "Visiter le site",
+    "webdesign.desc.artgam": "Lancé en juin 2026, ART GAM est un portfolio moderne mettant en valeur des réalisations en Motion Design, Graphic Design et Web Design à travers une expérience visuelle immersive.",
+    "webdesign.desc.lcd": "Créé en mai 2026, le site de La Clinique Dermatologique est une vitrine professionnelle dédiée aux soins de la peau, intégrant un formulaire de contact simple et efficace.",
+    "webdesign.desc.alagou": "Déployé en mai 2026, ALAGOU NANIE est un site vitrine dédié aux services de traiteur, présentant ses offres culinaires et permettant la commande en ligne de produits faits maison.",
+    "webdesign.desc.reddesigner": "En ligne depuis avril 2026, RED DESIGNER est une boutique e-commerce spécialisée dans les vêtements et accessoires personnalisés, fonctionnant sur le modèle Print On Demand.",
+    /* packages */
+    "packages": {
+      "title": "NOS OFFRES & TARIFS",
+      "desc": "Découvrez nos forfaits de design adaptés à vos besoins. Pour des demandes spécifiques, n'hésitez pas à nous contacter.",
+      "pkgA22": {
+        "title": "PACKAGE A22"
+      },
+      "pkgV5": {
+        "title": "PACKAGE V5"
+      },
+      "pkgEN": {
+        "title": "PACKAGE EN"
+      },
+      "pkg1M": {
+        "title": "PACKAGE 1M"
+      },
+      "pkg5U": {
+        "title": "PACKAGE 5U"
+      },
+      "pkg21S": {
+        "title": "PACKAGE 21S"
+      },
+      "btn": {
+        "choose": "CHOISIR"
+      },
+      "form": {
+        "title": "BESOIN D'UN SERVICE SUR-MESURE ?",
+        "desc": "Chaque projet est unique. Remplissez notre formulaire de découverte pour nous aider à cerner vos attentes et concevoir une offre adaptée à vos besoins spécifiques.",
+        "btn": "Remplir le formulaire"
+      }
+    },
+    "features": {
+      "pres2": "Présentation 2 propositions",
+      "pres3": "Présentation 3 propositions",
+      "formats1": "PNG, JPG, 3 Mockups",
+      "formats2": "PNG, JPG, Mockups illimités",
+      "guide": "Guide Logo",
+      "charte": "Charte Graphique",
+      "carte": "Carte de Visite",
+      "letterhead": "Letterhead",
+      "carte_letterhead": "Carte de Visite, Letterhead",
+      "badge_flyer": "Badge, Flyer",
+      "badge_3flyers": "Badge, 3 Flyers, Brochure",
+      "anim": "Animation Logo",
+      "vector": "PDF, SVG, AI",
+      "motion": "Motion Design",
+      "web": "Création de Site Web",
+      "visuel": "Conception de supports visuels",
+      "contenu": "Création de contenu",
+      "social": "Gestion de réseaux sociaux (2 mois)"
+    },
+    /* logo120.html */
+    "logo120.title": "NOTRE EXPÉRIENCE EN CRÉATION DE LOGOS",
+    "logo120.description": "Une collection représentative de notre parcours, présentant les identités visuelles créées pour nos clients à travers le monde, classées des réalisations les plus récentes aux plus anciennes.",
+    "logo120.highlight": "Une histoire unique derrière chaque création."
   },
   "en": {
     "nav.home": "Home",
@@ -101,7 +221,126 @@
     "index.testimonial8.role": "PHOTOGRAPHER & CEO OF LIZAY",
     "index.testimonial9.text": "\" Every field has those people who do what they have to do with excellence, without needing glory or tributes. I consider GAM as one of those unsung heroes, and I have no shame in saying he is my mentor in graphic design. This man has a love for what he does, and what he does returns it well. It is thanks to his patience that today, I can hold my head high and proudly say I am a brand designer \"",
     "index.testimonial9.author": "Hervey Lohn Eden DESTIN",
-    "index.testimonial9.role": "CEO of HAITIANPUNCH & BILLIENTE"
+    "index.testimonial9.role": "CEO of HAITIANPUNCH & BILLIENTE",
+    /* artgam */
+    "artgam.intro.p1": "Born in Port-au-Prince on July 24, 1994, to parents from Ganthier, Wesch Gamaël MEUS, known under the identity of ART GAM, grew up paving his way between the lower parts of the city, the streets of Delmas and Petion-Ville (Vacations in Ganthier). In the absence of a structured environment to guide his career, his childhood and adolescence were the scene of pure, collective, and insatiable exploration.",
+    "artgam.intro.p2": "Accompanied by his brothers, he spent his early years experimenting with everything he could get his hands on: inventing games, tinkering with electricity, taking apart electronic devices, repairing radios, reproducing drawings, or writing poetry and musical lyrics since 2005. Always ranked among the best students, Gamaël did not consider himself a prodigy, but rather a mind gifted with a rare capacity for adaptation and rapid learning. It was this universal instinct that naturally guided him towards images.",
+    "artgam.voyage.title": "The Digital Journey",
+    "artgam.voyage.p1": "It all really began in 2013. Armed with a simple Samsung slider phone, he enjoyed capturing moments, editing short videos, and retouching his photos by adding words. In 2015, the arrival of his first smartphone and the PicsArt application was a game-changer. He pushed the tool to its limits: background removal, blurring filters, color grading, and creating his first posters and logos. For him, the secret did not lie in the application itself, but in the deep understanding of each tool's function to solve a visual problem. It was in 2018 that he got his first laptop. His older brother installed Photoshop on it. Thanks to the logical gymnastics acquired on mobile, adapting to the industry-standard software was disconcertingly easy. Yet, he still worked in the shadows, purely out of passion. It wasn't until late 2019 that he finally discovered and put a name to what he was doing with his life: Graphic Designer. Encouraged and congratulated by his loved ones, he decided it was time to professionalize this raw talent.",
+    "artgam.saut.title": "The Professional Leap",
+    "artgam.saut.p1": "In January 2020, Gamaël joined the Procenter training center. Less to learn the software, which he already mastered, and more to absorb corporate codes, understand the market, and build a network. The years 2020 and 2021 required immense sacrifices. To match his ambitions, he practiced day and night. Not waiting for clients to knock on his door, he created his own opportunities. With his brothers, he multiplied entrepreneurial projects: a craft workshop, the creation of musical covers, and even an agricultural shop, projects for which he handled all the visual and design work. As practice, he designed everything: from badges to business cards, flyers, certificates, banners, logos, etc. His strategic collaboration with the JJ PROMO agency contributed to his advancement. Since then, Gamaël has never stopped learning: he has deepened his knowledge of graphic design, trained in other related skills, and accumulated rich experience, both through the creation of his own projects and businesses and by collaborating with other professionals.",
+    "artgam.justart.title": "JUST ART",
+    "artgam.justart.p1": "Today, ART GAM is the founder of the JUST ART agency, created in early 2025. Backed by an ecosystem of connected professionals, he has transformed his years of personal experience and collaborations into a machine designed to propel businesses forward. With a solid track record of over 25 brands deployed, 120 logos created, 1,500 graphic designs finalized, and over 100 clients (individuals, content creators, and institutions), he now masters the entire visual production chain. From initial brand strategy to Web Design, including content creation and social media management, JUST ART translates ideas into performance. The strength of ART GAM? A visceral creativity born from childhood experimentation, executed today with absolute corporate rigor.",
+    "artgam.logiciels.title": "MASTERED SOFTWARE",
+    "artgam.update": "Updated: July 2026",
+    "artgam.parcours.academique": "Academic Background",
+    "artgam.parcours.professionnel": "Professional Background",
+    "artgam.present": "Present",
+    "artgam.role.fondateur_manager": "Founder & Manager",
+    "artgam.role.collaborateur_graphiste": "Collaborator & Graphic Designer",
+    "artgam.role.graphiste_senior": "Senior Graphic Designer",
+    "artgam.role.fondateur_pdg": "Founder, CEO & Graphic Designer",
+    "artgam.role.cofondateur_graphiste": "Co-founder & Graphic Designer",
+    "artgam.role.professeur": "Computer Graphics Teacher",
+    "artgam.role.graphiste_moderateur": "Graphic Designer & Moderator",
+    "artgam.role.graphiste": "Graphic Designer",
+    "artgam.role.fondateur_gerant": "Founder, General Manager & Graphic Designer",
+    "artgam.role.cofondateur_dg": "Co-founder, General Director & Graphic Designer",
+    "artgam.role.red_designer": "Graphic Designer, Web Designer & Digital Strategist",
+    "artgam.edu.domestika": "After Effects, POD, Logo & Branding, Artificial Intelligence",
+    "artgam.edu.edcreative": "Website Creation & Digital Marketing",
+    "artgam.edu.gareth": "Complete Course on After Effects",
+    "artgam.edu.boulpik": "Trading (Smart Money Concept)",
+    "artgam.edu.grafi1": "Photoshop, Illustrator & Branding",
+    "artgam.edu.grafi2": "3D Animation, Maya & Z-Brush (Incomplete training)",
+    "artgam.edu.procenter": "Computer Graphics (Photoshop, Illustrator & InDesign)",
+    "artgam.edu.uni": "Faculty of Agronomic Sciences",
+    /* branding */
+    "branding.label.logo": "MAIN LOGO - VARIATIONS - MONOCHROME",
+    "branding.label.palette": "COLOR PALETTE",
+    "branding.label.typo": "TYPOGRAPHY",
+    "branding.label.font1": "Primary Font",
+    "branding.label.font2": "Secondary Font",
+    "branding.label.app": "LOGO APPLICATION",
+    "branding.label.com": "VISUAL COMMUNICATION",
+    "branding.label.com_app": "APPLICATION & VISUAL COMMUNICATION",
+    "branding.label.motion": "MOTION DESIGN",
+    "branding.label.anim": "LOGO ANIMATION",
+    "branding.label.collection": "COLLECTION",
+    "branding.label.tshirt": "T-SHIRT",
+    "branding.label.sante": "HEALTH INSURANCE",
+    "branding.label.servcomm": "COMM. SERVICES",
+    "branding.desc.reddesigner": "RED DESIGNER is an e-commerce platform launched in April 2026, specializing in Print On Demand textiles and accessories. Our mission was to design a dynamic visual identity capable of merging graphic boldness with a fully automated sales infrastructure. This system, driven by the energy of red, ensures striking brand consistency, from the digital catalog to the final packaging. A strategic alliance between raw creativity and modern commercial performance.",
+    "branding.desc.olamel": "OLAMEL is a leading medical institution designed to meet the structural challenges of the Haitian health system through a community-based approach. Our mission was to build a strong and credible visual identity capable of restoring the relationship of trust between the polyclinic and its patients in an environment saturated with misinformation. This project constitutes a strategic alliance between clinical expertise and digital innovation for health that is closer to everyone.",
+    "branding.desc.marica": "MARICA is a company of excellence dedicated to culinary art and the promotion of authentic Haitian flavors. Our mission was to professionalize the image of traditional products (such as manba, crémas, or sweet potato bread) to propel them towards a high-end market. By merging artisanal aesthetics with modern corporate design, we have created a visual identity that celebrates the terroir while guaranteeing absolute commercial credibility. A flavorful visual signature that transforms each product into a luxury experience.",
+    "branding.desc.alagou": "ALAGOU NANIE transcends culinary art to become a true family passion. Between authentic recipes and event decoration, we have designed a visual identity that sublimates every flavor, from homemade condiments to fine pastries. A memorable signature where the freshness of the ingredients meets the elegance of the design. The taste that remains in memory, now carried by a brand image of excellence.",
+    "branding.desc.strive": "STRIVE is a cutting-edge agency specializing in web development and digital marketing, designed to transform ambition into concrete results. True to its name, the platform embodies the perseverance and strategic effort necessary to achieve excellence in a competitive digital ecosystem. We have built a strong, corporate visual identity that reflects the power of innovation and commitment to the sustainable growth of our partners.",
+    "branding.desc.big": "BIG (Best Impact Group) is your trusted technological ally, specializing in devices and accessories that make your daily life smoother and more connected. We have designed a warm and dynamic identity that places the user at the heart of innovation, transforming every purchase into a simple, human, and accessible experience. Much more than a shop, we are a passionate team, determined to put the best of technology within your reach with proximity and expertise. Because together, we create the best impact for your digital future.",
+    "branding.desc.gebro": "GEBRO is a 360° visual communication agency dedicated to the strategic centralization of branding. We eliminate creative fragmentation by becoming the single point of contact for every institutional need. This synergy guarantees absolute visual harmony and uncompromised operational efficiency. A structure of excellence designed to propel the identity of large companies.",
+    "branding.desc.laflore": "LA FLORE PEPINIERE is a brand specializing in the sale of plants and custom landscaping. Our intervention consisted of professionalizing the brand's image by merging the organic freshness of nature with a sleek corporate design. This new identity transforms every green space into a true signature of prestige, inspiring trust and serenity. A perfect alliance between natural aesthetics and corporate rigor.",
+    "branding.desc.exploit": "EXPLOIT FERME CENTER is a leading company dedicated to the modernization and excellence of the agro-industrial sector. Our mission was to design a robust and corporate visual identity, capable of breaking the traditional codes of agriculture to impose a strong and reliable brand image. By merging organic elements with a clean design structure, we have transformed the perception of the farm to make it an essential leader in local production. A high-impact visual signature that perfectly combines the power of nature with the rigor of corporate innovation.",
+    /* webdesign */
+    "webdesign.btn.home": "Home Page",
+    "webdesign.btn.visit": "Visit the site",
+    "webdesign.desc.artgam": "Launched in June 2026, ART GAM is a modern portfolio showcasing achievements in Motion Design, Graphic Design, and Web Design through an immersive visual experience.",
+    "webdesign.desc.lcd": "Created in May 2026, the Dermatological Clinic website is a professional showcase dedicated to skin care, integrating a simple and effective contact form.",
+    "webdesign.desc.alagou": "Deployed in May 2026, ALAGOU NANIE is a showcase website dedicated to catering services, presenting its culinary offerings and allowing online ordering of homemade products.",
+    "webdesign.desc.reddesigner": "Online since April 2026, RED DESIGNER is an e-commerce store specializing in custom clothing and accessories, operating on the Print On Demand model.",
+    /* packages */
+    "packages": {
+      "title": "OUR OFFERS & PRICING",
+      "desc": "Discover our design packages tailored to your needs. For specific requests, do not hesitate to contact us.",
+      "pkgA22": {
+        "title": "PACKAGE A22"
+      },
+      "pkgV5": {
+        "title": "PACKAGE V5"
+      },
+      "pkgEN": {
+        "title": "PACKAGE EN"
+      },
+      "pkg1M": {
+        "title": "PACKAGE 1M"
+      },
+      "pkg5U": {
+        "title": "PACKAGE 5U"
+      },
+      "pkg21S": {
+        "title": "PACKAGE 21S"
+      },
+      "btn": {
+        "choose": "CHOOSE"
+      },
+      "form": {
+        "title": "NEED A CUSTOM SERVICE?",
+        "desc": "Every project is unique. Fill out our discovery form to help us understand your expectations and design an offer tailored to your specific needs.",
+        "btn": "Fill out the form"
+      }
+    },
+    "features": {
+      "pres2": "Presentation 2 proposals",
+      "pres3": "Presentation 3 proposals",
+      "formats1": "PNG, JPG, 3 Mockups",
+      "formats2": "PNG, JPG, Unlimited Mockups",
+      "guide": "Logo Guide",
+      "charte": "Brand Guidelines",
+      "carte": "Business Card",
+      "letterhead": "Letterhead",
+      "carte_letterhead": "Business Card, Letterhead",
+      "badge_flyer": "Badge, Flyer",
+      "badge_3flyers": "Badge, 3 Flyers, Brochure",
+      "anim": "Logo Animation",
+      "vector": "PDF, SVG, AI",
+      "motion": "Motion Design",
+      "web": "Website Creation",
+      "visuel": "Visual Assets Design",
+      "contenu": "Content Creation",
+      "social": "Social Media Management (2 months)"
+    },
+    /* logo120.html */
+    "logo120.title": "OUR EXPERIENCE IN LOGO CREATION",
+    "logo120.description": "A representative collection of our journey, showcasing the visual identities created for our clients around the world, ordered from the most recent to the oldest creations.",
+    "logo120.highlight": "A unique story behind each creation."
   },
   "pt": {
     "nav.home": "Início",
@@ -153,6 +392,125 @@
     "index.testimonial8.role": "FOTÓGRAFO & CEO DA LIZAY",
     "index.testimonial9.text": "\" Cada área tem aquelas pessoas que fazem o que têm que fazer com excelência, sem precisar de glória ou homenagens. Considero GAM como um desses heróis anônimos e não tenho vergonha de dizer que ele é meu mentor em design gráfico. Esse homem tem amor pelo que faz e o que faz lhe retribui muito bem. É graças à sua paciência que hoje posso levantar a cabeça e dizer com orgulho que sou um brand designer \"",
     "index.testimonial9.author": "Hervey Lohn Eden DESTIN",
-    "index.testimonial9.role": "CEO of HAITIANPUNCH & BILLIENTE"
+    "index.testimonial9.role": "CEO of HAITIANPUNCH & BILLIENTE",
+    /* artgam */
+    "artgam.intro.p1": "Nascido em Porto Príncipe a 24 de julho de 1994, filho de pais originários de Ganthier, Wesch Gamaël MEUS, conhecido sob a identidade de ART GAM, cresceu abrindo o seu caminho entre a parte baixa da cidade, as ruas de Delmas e de Petion-Ville (Férias em Ganthier). Na ausência de um ambiente estruturado para orientar a sua carreira, a sua infância e adolescência foram palco de uma exploração pura, coletiva e insaciável.",
+    "artgam.intro.p2": "Acompanhado pelos seus irmãos, passou os primeiros anos a experimentar tudo o que lhe vinha à mão: inventar jogos, mexer com eletricidade, desmontar aparelhos eletrónicos, reparar rádios, reproduzir desenhos ou escrever poesia e letras musicais desde 2005. Sempre classificado entre os melhores alunos, Gamaël não se considerava um sobredotado, mas antes uma mente dotada de uma rara capacidade de adaptação e de aprendizagem rápida. Foi este instinto universal que o guiou naturalmente para a imagem.",
+    "artgam.voyage.title": "A Jornada Digital",
+    "artgam.voyage.p1": "Tudo começou realmente em 2013. Armado com um simples telemóvel de ecrã deslizante Samsung, divertia-se a capturar momentos, a editar pequenos vídeos e a retocar as suas fotografias adicionando palavras. Em 2015, a chegada do seu primeiro smartphone e da aplicação PicsArt mudou o jogo. Levou a ferramenta aos seus limites: recorte, gestão de fundos, filtros de desfoque, gradação de cores e criação dos seus primeiros pósteres e logótipos. Para ele, o segredo não residia na aplicação em si, mas na compreensão profunda da função de cada ferramenta para resolver um problema visual. Foi em 2018 que teve acesso ao seu primeiro computador portátil. O seu irmão mais velho instalou-lhe o Photoshop. Graças à ginástica lógica adquirida no telemóvel, a adaptação ao software de referência fez-se com uma facilidade desconcertante. No entanto, continuava a trabalhar na sombra, por pura paixão. Só no final de 2019 é que descobriu e deu finalmente um nome ao que estava a fazer da sua vida: Designer Gráfico. Encorajado e felicitado pelos seus entes queridos, decidiu que estava na altura de profissionalizar este talento bruto.",
+    "artgam.saut.title": "O Salto Profissional",
+    "artgam.saut.p1": "Em janeiro de 2020, Gamaël ingressou no centro de formação Procenter. Menos para aprender os softwares, que já dominava, do que para absorver os códigos corporativos, compreender o mercado e construir uma rede de contactos (networking). Os anos de 2020 e 2021 exigiram imensos sacrifícios. Para estar à altura das suas ambições, praticava dia e noite. Não esperando que os clientes batessem à sua porta, criou as suas próprias oportunidades. Com os seus irmãos, multiplicou os projetos empreendedores: uma oficina de artesanato, a criação de capas musicais e até uma loja agrícola, projetos para os quais assegurou todo o trabalho visual e de design. A título de prática, desenhou tudo: desde crachás a cartões de visita, folhetos, certificados, banners, logótipos, etc. A sua colaboração estratégica com a agência JJ PROMO contribuiu para o seu progresso. Desde então, Gamaël nunca parou de aprender: aprofundou os seus conhecimentos em design gráfico, formou-se noutras competências relacionadas e acumulou uma rica experiência, tanto através da criação dos seus próprios projetos e empresas, como colaborando com outros profissionais.",
+    "artgam.justart.title": "JUST ART",
+    "artgam.justart.p1": "Hoje, ART GAM é o fundador da agência JUST ART, criada no início de 2025. Apoiado por um ecossistema de profissionais conectados, transformou os seus anos de experiência pessoal e colaborações numa máquina de impulsionar empresas. Com um histórico sólido de mais de 25 marcas implementadas, 120 logótipos criados, 1.500 designs gráficos finalizados e mais de 100 clientes (particulares, criadores de conteúdos e instituições), domina agora toda a cadeia de produção visual. Desde a estratégia inicial da marca ao Web Design, passando pela criação de conteúdos e gestão de redes sociais, a JUST ART traduz ideias em desempenho. A força de ART GAM? Uma criatividade visceral nascida da experimentação infantil, hoje executada com absoluto rigor corporativo.",
+    "artgam.logiciels.title": "SOFTWARES DOMINADOS",
+    "artgam.update": "Atualizado: Julho 2026",
+    "artgam.parcours.academique": "Percurso Académico",
+    "artgam.parcours.professionnel": "Percurso Profissional",
+    "artgam.present": "Presente",
+    "artgam.role.fondateur_manager": "Fundador & Gestor",
+    "artgam.role.collaborateur_graphiste": "Colaborador & Designer Gráfico",
+    "artgam.role.graphiste_senior": "Designer Gráfico Sénior",
+    "artgam.role.fondateur_pdg": "Fundador, CEO & Designer Gráfico",
+    "artgam.role.cofondateur_graphiste": "Co-fundador & Designer Gráfico",
+    "artgam.role.professeur": "Professor de Computação Gráfica",
+    "artgam.role.graphiste_moderateur": "Designer Gráfico & Moderador",
+    "artgam.role.graphiste": "Designer Gráfico",
+    "artgam.role.fondateur_gerant": "Fundador, Gerente Principal & Designer Gráfico",
+    "artgam.role.cofondateur_dg": "Co-fundador, Diretor Geral & Designer Gráfico",
+    "artgam.role.red_designer": "Designer Gráfico, Web Designer & Estrategista Digital",
+    "artgam.edu.domestika": "After Effects, POD, Logo & Branding, Inteligência Artificial",
+    "artgam.edu.edcreative": "Criação de Sites & Marketing Digital",
+    "artgam.edu.gareth": "Curso completo de After Effects",
+    "artgam.edu.boulpik": "Trading (Smart Money Concept)",
+    "artgam.edu.grafi1": "Photoshop, Illustrator & Branding",
+    "artgam.edu.grafi2": "Animação 3D, Maya & Z-Brush (Formação incompleta)",
+    "artgam.edu.procenter": "Computação Gráfica (Photoshop, Illustrator & InDesign)",
+    "artgam.edu.uni": "Faculdade de Ciências Agronómicas",
+    /* branding */
+    "branding.label.logo": "LOGOTIPO PRINCIPAL - VARIAÇÕES - MONOCROMÁTICO",
+    "branding.label.palette": "PALETA DE CORES",
+    "branding.label.typo": "TIPOGRAFIA",
+    "branding.label.font1": "Fonte Principal",
+    "branding.label.font2": "Fonte Secundária",
+    "branding.label.app": "APLICAÇÃO DO LOGOTIPO",
+    "branding.label.com": "COMUNICAÇÃO VISUAL",
+    "branding.label.com_app": "APLICAÇÃO & COMUNICAÇÃO VISUAL",
+    "branding.label.motion": "MOTION DESIGN",
+    "branding.label.anim": "ANIMAÇÃO DO LOGOTIPO",
+    "branding.label.collection": "COLEÇÃO",
+    "branding.label.tshirt": "T-SHIRT",
+    "branding.label.sante": "SEGURO SAÚDE",
+    "branding.label.servcomm": "SERVIÇOS DE COM.",
+    "branding.desc.reddesigner": "A RED DESIGNER é uma plataforma de e-commerce lançada em abril de 2026, especializada em têxteis e acessórios Print On Demand. A nossa missão foi criar uma identidade visual dinâmica capaz de fundir a ousadia gráfica com uma infraestrutura de vendas totalmente automatizada. Este sistema, impulsionado pela energia do vermelho, garante uma consistência de marca marcante, desde o catálogo digital até à embalagem final. Uma aliança estratégica entre a criatividade pura e a performance comercial moderna.",
+    "branding.desc.olamel": "A OLAMEL é uma instituição médica de referência concebida para responder aos desafios estruturais do sistema de saúde haitiano através de uma abordagem de proximidade. A nossa missão foi construir uma identidade visual forte e credível, capaz de restaurar a relação de confiança entre a policlínica e os seus pacientes num ambiente saturado de desinformação. Este projeto constitui uma aliança estratégica entre a perícia clínica e a inovação digital para uma saúde mais próxima de todos.",
+    "branding.desc.marica": "A MARICA é uma empresa de excelência dedicada à arte culinária e à promoção dos autênticos sabores haitianos. A nossa missão foi profissionalizar a imagem de produtos tradicionais (como o manba, o crémas ou o pão de batata) para impulsioná-los para um mercado premium. Ao fundir a estética artesanal com um design institucional moderno, criámos uma identidade visual que celebra o terroir ao mesmo tempo que garante absoluta credibilidade comercial. Uma saborosa assinatura visual que transforma cada produto numa experiência de luxo.",
+    "branding.desc.alagou": "ALAGOU NANIE transcende a arte culinária para se tornar uma verdadeira paixão de família. Entre receitas autênticas e decoração de eventos, desenhámos uma identidade visual que sublima cada sabor, desde os condimentos caseiros à pastelaria fina. Uma assinatura memorável onde a frescura dos ingredientes se cruza com a elegância do design. O sabor que fica na memória, agora suportado por uma imagem de marca de excelência.",
+    "branding.desc.strive": "STRIVE é uma agência de ponta especializada em desenvolvimento web e marketing digital, concebida para transformar a ambição em resultados concretos. Fiel ao seu nome, a plataforma encarna a perseverança e o esforço estratégico necessários para alcançar a excelência num ecossistema digital competitivo. Construímos uma identidade visual corporativa e forte que reflete o poder da inovação e o compromisso com o crescimento sustentável dos nossos parceiros.",
+    "branding.desc.big": "A BIG (Best Impact Group) é a sua aliada tecnológica de confiança, especializada em dispositivos e acessórios que tornam o seu dia-a-dia mais fluido e conectado. Criámos uma identidade acolhedora e dinâmica que coloca o utilizador no centro da inovação, transformando cada compra numa experiência simples, humana e acessível. Muito mais que uma loja, somos uma equipa apaixonada, determinada em colocar o melhor da tecnologia ao seu alcance com proximidade e experiência. Porque juntos, criamos o melhor impacto para o seu futuro digital.",
+    "branding.desc.gebro": "A GEBRO é uma agência de comunicação visual 360° dedicada à centralização estratégica da imagem de marca. Eliminamos a fragmentação criativa, tornando-nos o único ponto de contacto para cada necessidade institucional. Esta sinergia garante harmonia visual absoluta e eficiência operacional sem compromissos. Uma estrutura de excelência desenhada para impulsionar a identidade de grandes empresas.",
+    "branding.desc.laflore": "LA FLORE PEPINIERE é uma marca especializada na venda de plantas e paisagismo à medida. A nossa intervenção consistiu em profissionalizar a imagem da marca, fundindo a frescura orgânica da natureza com um design institucional elegante. Esta nova identidade transforma cada espaço verde numa verdadeira assinatura de prestígio, inspirando confiança e serenidade. Uma aliança perfeita entre a estética natural e o rigor corporativo.",
+    "branding.desc.exploit": "A EXPLOIT FERME CENTER é uma empresa líder dedicada à modernização e excelência do setor agroindustrial. A nossa missão foi desenhar uma identidade visual robusta e corporativa, capaz de quebrar os códigos tradicionais da agricultura para impor uma imagem de marca forte e confiável. Ao fundir elementos orgânicos com uma estrutura de design limpa, transformámos a percepção da fazenda para torná-la um líder essencial na produção local. Uma assinatura visual de alto impacto que combina perfeitamente o poder da natureza com o rigor da inovação corporativa.",
+    /* webdesign */
+    "webdesign.btn.home": "Página Inicial",
+    "webdesign.btn.visit": "Visitar o site",
+    "webdesign.desc.artgam": "Lançado em junho de 2026, ART GAM é um portefólio moderno que destaca realizações em Motion Design, Design Gráfico e Web Design através de uma experiência visual imersiva.",
+    "webdesign.desc.lcd": "Criado em maio de 2026, o site da Clínica Dermatológica é uma vitrine profissional dedicada aos cuidados da pele, integrando um formulário de contacto simples e eficaz.",
+    "webdesign.desc.alagou": "Implementado em maio de 2026, ALAGOU NANIE é um site vitrine dedicado a serviços de catering, apresentando as suas ofertas culinárias e permitindo a encomenda online de produtos caseiros.",
+    "webdesign.desc.reddesigner": "Online desde abril de 2026, a RED DESIGNER é uma loja de e-commerce especializada em roupas e acessórios personalizados, operando no modelo Print On Demand.",
+    /* packages */
+    "packages": {
+      "title": "NOSSAS OFERTAS E PREÇOS",
+      "desc": "Descubra nossos pacotes de design adaptados às suas necessidades. Para solicitações específicas, não hesite em nos contatar.",
+      "pkgA22": {
+        "title": "PACKAGE A22"
+      },
+      "pkgV5": {
+        "title": "PACKAGE V5"
+      },
+      "pkgEN": {
+        "title": "PACKAGE EN"
+      },
+      "pkg1M": {
+        "title": "PACKAGE 1M"
+      },
+      "pkg5U": {
+        "title": "PACKAGE 5U"
+      },
+      "pkg21S": {
+        "title": "PACKAGE 21S"
+      },
+      "btn": {
+        "choose": "ESCOLHER"
+      },
+      "form": {
+        "title": "PRECISA DE UM SERVIÇO PERSONALIZADO?",
+        "desc": "Cada projeto é único. Preencha nosso formulário de descoberta para nos ajudar a entender suas expectativas e elaborar uma oferta adaptada às suas necessidades específicas.",
+        "btn": "Preencher o formulário"
+      }
+    },
+    "features": {
+      "pres2": "Apresentação de 2 propostas",
+      "pres3": "Apresentação de 3 propostas",
+      "formats1": "PNG, JPG, 3 Mockups",
+      "formats2": "PNG, JPG, Mockups Ilimitados",
+      "guide": "Guia do Logotipo",
+      "charte": "Manual da Marca",
+      "carte": "Cartão de Visita",
+      "letterhead": "Papel Timbrado",
+      "carte_letterhead": "Cartão de Visita, Papel Timbrado",
+      "badge_flyer": "Crachá, Flyer",
+      "badge_3flyers": "Crachá, 3 Flyers, Brochura",
+      "anim": "Animação de Logotipo",
+      "vector": "PDF, SVG, AI",
+      "motion": "Motion Design",
+      "web": "Criação de Site",
+      "visuel": "Design de Materiais Visuais",
+      "contenu": "Criação de Conteúdo",
+      "social": "Gestão de Redes Sociais (2 meses)"
+    },
+    /* logo120.html */
+    "logo120.title": "NOSSA EXPERIÊNCIA EM CRIAÇÃO DE LOGOTIPOS",
+    "logo120.description": "Uma coleção representativa da nossa trajetória, apresentando as identidades visuais criadas para os nossos clientes ao redor do mundo, ordenadas das realizações mais recentes às mais antigas.",
+    "logo120.highlight": "Uma história única por trás de cada criação."
   }
 }
