@@ -111,56 +111,36 @@
     "webdesign.desc.lcd": "Créé en mai 2026, le site de La Clinique Dermatologique est une vitrine professionnelle dédiée aux soins de la peau, intégrant un formulaire de contact simple et efficace.",
     "webdesign.desc.alagou": "Déployé en mai 2026, ALAGOU NANIE est un site vitrine dédié aux services de traiteur, présentant ses offres culinaires et permettant la commande en ligne de produits faits maison.",
     "webdesign.desc.reddesigner": "En ligne depuis avril 2026, RED DESIGNER est une boutique e-commerce spécialisée dans les vêtements et accessoires personnalisés, fonctionnant sur le modèle Print On Demand.",
-    "packages": {
-      "title": "NOS OFFRES & TARIFS",
-      "desc": "Découvrez nos forfaits de design adaptés à vos besoins. Pour des demandes spécifiques, n'hésitez pas à nous contacter.",
-      "pkgA22": {
-        "title": "PACKAGE A22"
-      },
-      "pkgV5": {
-        "title": "PACKAGE V5"
-      },
-      "pkgEN": {
-        "title": "PACKAGE EN"
-      },
-      "pkg1M": {
-        "title": "PACKAGE 1M"
-      },
-      "pkg5U": {
-        "title": "PACKAGE 5U"
-      },
-      "pkg21S": {
-        "title": "PACKAGE 21S"
-      },
-      "btn": {
-        "choose": "CHOISIR"
-      },
-      "form": {
-        "title": "BESOIN D'UN SERVICE SUR-MESURE ?",
-        "desc": "Chaque projet est unique. Remplissez notre formulaire de découverte pour nous aider à cerner vos attentes et concevoir une offre adaptée à vos besoins spécifiques.",
-        "btn": "Remplir le formulaire"
-      }
-    },
-    "features": {
-      "pres2": "Présentation 2 propositions",
-      "pres3": "Présentation 3 propositions",
-      "formats1": "PNG, JPG, 3 Mockups",
-      "formats2": "PNG, JPG, Mockups illimités",
-      "guide": "Guide Logo",
-      "charte": "Charte Graphique",
-      "carte": "Carte de Visite",
-      "letterhead": "Letterhead",
-      "carte_letterhead": "Carte de Visite, Letterhead",
-      "badge_flyer": "Badge, Flyer",
-      "badge_3flyers": "Badge, 3 Flyers, Brochure",
-      "anim": "Animation Logo",
-      "vector": "PDF, SVG, AI",
-      "motion": "Motion Design",
-      "web": "Création de Site Web",
-      "visuel": "Conception de supports visuels",
-      "contenu": "Création de contenu",
-      "social": "Gestion de réseaux sociaux (2 mois)"
-    },
+    "packages.title": "OUR OFFERS & PRICING",
+    "packages.desc": "Discover our design packages tailored to your needs. For specific requests, do not hesitate to contact us.",
+    "packages.pkgA22.title": "PACKAGE A22",
+    "packages.pkgV5.title": "PACKAGE V5",
+    "packages.pkgEN.title": "PACKAGE EN",
+    "packages.pkg1M.title": "PACKAGE 1M",
+    "packages.pkg5U.title": "PACKAGE 5U",
+    "packages.pkg21S.title": "PACKAGE 21S",
+    "packages.btn.choose": "CHOOSE",
+    "packages.form.title": "NEED A CUSTOM SERVICE?",
+    "packages.form.desc": "Every project is unique. Fill out our discovery form to help us understand your expectations and design an offer tailored to your specific needs.",
+    "packages.form.btn": "Fill out the form",
+    "packages.features.pres2": "Presentation 2 proposals",
+    "packages.features.pres3": "Presentation 3 proposals",
+    "packages.features.formats1": "PNG, JPG, 3 Mockups",
+    "packages.features.formats2": "PNG, JPG, Unlimited Mockups",
+    "packages.features.guide": "Logo Guide",
+    "packages.features.charte": "Brand Guidelines",
+    "packages.features.carte": "Business Card",
+    "packages.features.letterhead": "Letterhead",
+    "packages.features.carte_letterhead": "Business Card, Letterhead",
+    "packages.features.badge_flyer": "Badge, Flyer",
+    "packages.features.badge_3flyers": "Badge, 3 Flyers, Brochure",
+    "packages.features.anim": "Logo Animation",
+    "packages.features.vector": "PDF, SVG, AI",
+    "packages.features.motion": "Motion Design",
+    "packages.features.web": "Website Creation",
+    "packages.features.visuel": "Visual Assets Design",
+    "packages.features.contenu": "Content Creation",
+    "packages.features.social": "Social Media Management (2 months)",
     "logo120.title": "NOTRE EXPÉRIENCE EN CRÉATION DE LOGOS",
     "logo120.description": "Une collection représentative de notre parcours, présentant les identités visuelles créées pour nos clients à travers le monde, classées des réalisations les plus récentes aux plus anciennes.",
     "logo120.highlight": "Une histoire unique derrière chaque création."
@@ -277,56 +257,36 @@
     "webdesign.desc.lcd": "Created in May 2026, the Dermatological Clinic website is a professional showcase dedicated to skin care, integrating a simple and effective contact form.",
     "webdesign.desc.alagou": "Deployed in May 2026, ALAGOU NANIE is a showcase website dedicated to catering services, presenting its culinary offerings and allowing online ordering of homemade products.",
     "webdesign.desc.reddesigner": "Online since April 2026, RED DESIGNER is an e-commerce store specializing in custom clothing and accessories, operating on the Print On Demand model.",
-    "packages": {
-      "title": "OUR OFFERS & PRICING",
-      "desc": "Discover our design packages tailored to your needs. For specific requests, do not hesitate to contact us.",
-      "pkgA22": {
-        "title": "PACKAGE A22"
-      },
-      "pkgV5": {
-        "title": "PACKAGE V5"
-      },
-      "pkgEN": {
-        "title": "PACKAGE EN"
-      },
-      "pkg1M": {
-        "title": "PACKAGE 1M"
-      },
-      "pkg5U": {
-        "title": "PACKAGE 5U"
-      },
-      "pkg21S": {
-        "title": "PACKAGE 21S"
-      },
-      "btn": {
-        "choose": "CHOOSE"
-      },
-      "form": {
-        "title": "NEED A CUSTOM SERVICE?",
-        "desc": "Every project is unique. Fill out our discovery form to help us understand your expectations and design an offer tailored to your specific needs.",
-        "btn": "Fill out the form"
-      }
-    },
-    "features": {
-      "pres2": "Presentation 2 proposals",
-      "pres3": "Presentation 3 proposals",
-      "formats1": "PNG, JPG, 3 Mockups",
-      "formats2": "PNG, JPG, Unlimited Mockups",
-      "guide": "Logo Guide",
-      "charte": "Brand Guidelines",
-      "carte": "Business Card",
-      "letterhead": "Letterhead",
-      "carte_letterhead": "Business Card, Letterhead",
-      "badge_flyer": "Badge, Flyer",
-      "badge_3flyers": "Badge, 3 Flyers, Brochure",
-      "anim": "Logo Animation",
-      "vector": "PDF, SVG, AI",
-      "motion": "Motion Design",
-      "web": "Website Creation",
-      "visuel": "Visual Assets Design",
-      "contenu": "Content Creation",
-      "social": "Social Media Management (2 months)"
-    },
+    "packages.title": "OUR OFFERS & PRICING",
+    "packages.desc": "Discover our design packages tailored to your needs. For specific requests, do not hesitate to contact us.",
+    "packages.pkgA22.title": "PACKAGE A22",
+    "packages.pkgV5.title": "PACKAGE V5",
+    "packages.pkgEN.title": "PACKAGE EN",
+    "packages.pkg1M.title": "PACKAGE 1M",
+    "packages.pkg5U.title": "PACKAGE 5U",
+    "packages.pkg21S.title": "PACKAGE 21S",
+    "packages.btn.choose": "CHOOSE",
+    "packages.form.title": "NEED A CUSTOM SERVICE?",
+    "packages.form.desc": "Every project is unique. Fill out our discovery form to help us understand your expectations and design an offer tailored to your specific needs.",
+    "packages.form.btn": "Fill out the form",
+    "packages.features.pres2": "Presentation 2 proposals",
+    "packages.features.pres3": "Presentation 3 proposals",
+    "packages.features.formats1": "PNG, JPG, 3 Mockups",
+    "packages.features.formats2": "PNG, JPG, Unlimited Mockups",
+    "packages.features.guide": "Logo Guide",
+    "packages.features.charte": "Brand Guidelines",
+    "packages.features.carte": "Business Card",
+    "packages.features.letterhead": "Letterhead",
+    "packages.features.carte_letterhead": "Business Card, Letterhead",
+    "packages.features.badge_flyer": "Badge, Flyer",
+    "packages.features.badge_3flyers": "Badge, 3 Flyers, Brochure",
+    "packages.features.anim": "Logo Animation",
+    "packages.features.vector": "PDF, SVG, AI",
+    "packages.features.motion": "Motion Design",
+    "packages.features.web": "Website Creation",
+    "packages.features.visuel": "Visual Assets Design",
+    "packages.features.contenu": "Content Creation",
+    "packages.features.social": "Social Media Management (2 months)",
     "logo120.title": "OUR EXPERIENCE IN LOGO CREATION",
     "logo120.description": "A representative collection of our journey, showcasing the visual identities created for our clients around the world, ordered from the most recent to the oldest creations.",
     "logo120.highlight": "A unique story behind each creation."
@@ -443,56 +403,36 @@
     "webdesign.desc.lcd": "Criado em maio de 2026, o site da Clínica Dermatológica é uma vitrine profissional dedicada aos cuidados da pele, integrando um formulário de contacto simples e eficaz.",
     "webdesign.desc.alagou": "Implementado em maio de 2026, ALAGOU NANIE é um site vitrine dedicado a serviços de catering, apresentando as suas ofertas culinárias e permitindo a encomenda online de produtos caseiros.",
     "webdesign.desc.reddesigner": "Online desde abril de 2026, a RED DESIGNER é uma loja de e-commerce especializada em roupas e acessórios personalizados, operando no modelo Print On Demand.",
-    "packages": {
-      "title": "NOSSAS OFERTAS E PREÇOS",
-      "desc": "Descubra nossos pacotes de design adaptados às suas necessidades. Para solicitações específicas, não hesite em nos contatar.",
-      "pkgA22": {
-        "title": "PACKAGE A22"
-      },
-      "pkgV5": {
-        "title": "PACKAGE V5"
-      },
-      "pkgEN": {
-        "title": "PACKAGE EN"
-      },
-      "pkg1M": {
-        "title": "PACKAGE 1M"
-      },
-      "pkg5U": {
-        "title": "PACKAGE 5U"
-      },
-      "pkg21S": {
-        "title": "PACKAGE 21S"
-      },
-      "btn": {
-        "choose": "ESCOLHER"
-      },
-      "form": {
-        "title": "PRECISA DE UM SERVIÇO PERSONALIZADO?",
-        "desc": "Cada projeto é único. Preencha nosso formulário de descoberta para nos ajudar a entender suas expectativas e elaborar uma oferta adaptada às suas necessidades específicas.",
-        "btn": "Preencher o formulário"
-      }
-    },
-    "features": {
-      "pres2": "Apresentação de 2 propostas",
-      "pres3": "Apresentação de 3 propostas",
-      "formats1": "PNG, JPG, 3 Mockups",
-      "formats2": "PNG, JPG, Mockups Ilimitados",
-      "guide": "Guia do Logotipo",
-      "charte": "Manual da Marca",
-      "carte": "Cartão de Visita",
-      "letterhead": "Papel Timbrado",
-      "carte_letterhead": "Cartão de Visita, Papel Timbrado",
-      "badge_flyer": "Crachá, Flyer",
-      "badge_3flyers": "Crachá, 3 Flyers, Brochura",
-      "anim": "Animação de Logotipo",
-      "vector": "PDF, SVG, AI",
-      "motion": "Motion Design",
-      "web": "Criação de Site",
-      "visuel": "Design de Materiais Visuais",
-      "contenu": "Criação de Conteúdo",
-      "social": "Gestão de Redes Sociais (2 meses)"
-    },
+    "packages.title": "NOSSAS OFERTAS E PREÇOS",
+    "packages.desc": "Descubra nossos pacotes de design adaptados às suas necessidades. Para solicitações específicas, não hesite em nos contatar.",
+    "packages.pkgA22.title": "PACKAGE A22",
+    "packages.pkgV5.title": "PACKAGE V5",
+    "packages.pkgEN.title": "PACKAGE EN",
+    "packages.pkg1M.title": "PACKAGE 1M",
+    "packages.pkg5U.title": "PACKAGE 5U",
+    "packages.pkg21S.title": "PACKAGE 21S",
+    "packages.btn.choose": "ESCOLHER",
+    "packages.form.title": "PRECISA DE UM SERVIÇO PERSONALIZADO?",
+    "packages.form.desc": "Cada projeto é único. Preencha nosso formulário de descoberta para nos ajudar a entender suas expectativas e elaborar uma oferta adaptada às suas necessidades específicas.",
+    "packages.form.btn": "Preencher o formulário",
+    "packages.features.pres2": "Apresentação de 2 propostas",
+    "packages.features.pres3": "Apresentação de 3 propostas",
+    "packages.features.formats1": "PNG, JPG, 3 Mockups",
+    "packages.features.formats2": "PNG, JPG, Mockups Ilimitados",
+    "packages.features.guide": "Guia do Logotipo",
+    "packages.features.charte": "Manual da Marca",
+    "packages.features.carte": "Cartão de Visita",
+    "packages.features.letterhead": "Papel Timbrado",
+    "packages.features.carte_letterhead": "Cartão de Visita, Papel Timbrado",
+    "packages.features.badge_flyer": "Crachá, Flyer",
+    "packages.features.badge_3flyers": "Crachá, 3 Flyers, Brochura",
+    "packages.features.anim": "Animação de Logotipo",
+    "packages.features.vector": "PDF, SVG, AI",
+    "packages.features.motion": "Motion Design",
+    "packages.features.web": "Criação de Site",
+    "packages.features.visuel": "Design de Materiais Visuais",
+    "packages.features.contenu": "Criação de Conteúdo",
+    "packages.features.social": "Gestão de Redes Sociais (2 meses)",
     "logo120.title": "NOSSA EXPERIÊNCIA EM CRIAÇÃO DE LOGOTIPOS",
     "logo120.description": "Uma coleção representativa da nossa trajetória, apresentando as identidades visuais criadas para os nossos clientes ao redor do mundo, ordenadas das realizações mais recentes às mais antigas.",
     "logo120.highlight": "Uma história única por trás de cada criação."
